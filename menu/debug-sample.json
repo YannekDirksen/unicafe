@@ -4,7 +4,7 @@
   "items": [
    {
     "name": "Asian-style tofu and corn in BBQ sauce",
-    "ingredients": "Tofu dices (Tofu* (SOYbeans* and water), gluten free SOY sauce* (SOYbeans*, WHEAT* and salt), water, flavor extract mixture (garlic*, lemon*, coriander*, ginger* and chili*), rapeseed oil*, paprika powder* and turmeric powder*. *organic ingredient), water, sweet corn kernels (corn grain (Hungary)), sweet potato dices (sweet potato), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), red pepper cube (red pepper (100%, Poland)), BBQ sauce (Tomato purée, sugar, cane sugar (18%), spirit vinegar, apple juice, modified starch, salt, water, garlic puree, colour (plain caramel), smoked water (0.5%), onion powder, horseradish, spices (cumin, chili 0.15%), smoked salt (0.1%), acidity regulator (citric acid).), onion (onion (100%)), cornstarch, white balsamic vinegar (white wine vinegar, grape juice concentrate, antioxidant (E228 potassium hydrogen SULPHITE)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), smoked paprika powder, chili seasoning. Hiilijalanjälki: 0.21 kg CO2e / annos",
+    "ingredients": "Tofu dices (Tofu* (SOYbeans* and water), gluten free SOY sauce* (SOYbeans*, WHEAT* and salt), water, flavor extract mixture (garlic*, lemon*, coriander*, ginger* and chili*), rapeseed oil*, paprika powder* and turmeric powder*. *organic ingredient), water, sweet corn kernels (corn grain (Hungary)), sweet potato dices (sweet potato), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), red pepper cube (red pepper (100%, Poland)), BBQ sauce (Tomato purée, sugar, cane sugar (18%), spirit vinegar, apple juice, modified starch, salt, water, garlic puree, colour (plain caramel), smoked water (0.5%), onion powder, horseradish, spices (cumin, chili 0.15%), smoked salt (0.1%), acidity regulator (citric acid).), onion (onion (100%)), cornstarch, white balsamic vinegar (white wine vinegar, grape juice concentrate, antioxidant (E228 potassium hydrogen SULPHITE)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), smoked paprika powder, chili seasoning. Hiilijalanjälki: 0.40 kg CO2e / annos",
     "nutrition": "Energy 513kJ, energy 122kcal, fat 5.4g, of which saturated fat 0.7g, carbohydrate 10g, of which sugars 4.6g, protein 7.5g, salt 0.36g, fibre 0.9g, lactose 0g.",
     "meta": {
      "0": [
@@ -30,22 +30,19 @@
    },
    {
     "name": "Salmon casserol with potato",
-    "ingredients": "Potato strips (potato), MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), warm smoked SALMON groats (SALMON (Salmo salar, farmed in Norway), salt.), onion (onion (Poland)), hot smoked RAINBOW TROUT fillet (RAINBOW TROUT (Oncorhynchus mykiss, cultured Finland), salt), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), dill (dill (origin: India or EU)), black pepper. Hiilijalanjälki: 0.47 kg CO2e / annos",
+    "ingredients": "Potato strips (potato), MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), warm smoked SALMON groats (SALMON (Salmo salar, farmed in Norway), salt.), onion (onion (Poland)), hot smoked RAINBOW TROUT fillet (RAINBOW TROUT (Oncorhynchus mykiss, cultured Finland), salt), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), dill (dill (origin: India or EU)), black pepper. Hiilijalanjälki: 0.63 kg CO2e / annos",
     "nutrition": "Energy 517kJ, energy 124kcal, fat 6.1g, of which saturated fat 0.9g, carbohydrate 12g, of which sugars 1.0g, protein 4.7g, salt 0.59g, fibre 0.8g, lactose 0g.",
     "meta": {
      "0": [
       "G",
       "KELA",
-      "L",
-      "Ilmastovalinta"
+      "L"
      ],
      "1": [
       "fish",
       "milk"
      ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": [],
@@ -54,7 +51,7 @@
    },
    {
     "name": "Chicken with Mozzarella, tomato and basil sauce",
-    "ingredients": "Chicken butterfly fillet (chicken fillet (91 %), water, iodised seasalt. Origin of chicken Finland), tomato (Tomato), canola oil (rapeseed oil), MOZZARELLA (Pasteurised cow's MILK, salt, starter cultures (including MILK), coagulant), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), black pepper, olive oil (extra virgin olive oil), onion (onion (100%)), sun-dried tomato (sun-dried tomato (non-EU), sunflower oil, salt, garlic, wine vinegar, acidity regulator (E270)), rosemary, bay leaf (Bay leaf), tomato juice (Tomato juice from concentrate, sugar, salt), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), salt (Salt, iodine (2.5 mg/100g), anti-caking agent (E535)), soft brown sugar (Sugar and cane sugar syrup), lemon juice (lemon juice made from concentrate (non EU).), basil (basil). Hiilijalanjälki: 0.60 kg CO2e / annos",
+    "ingredients": "Chicken butterfly fillet (chicken fillet (91 %), water, iodised seasalt. Origin of chicken Finland), tomato (Tomato), canola oil (rapeseed oil), MOZZARELLA (Pasteurised cow's MILK, salt, starter cultures (including MILK), coagulant), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), onion (onion (100%)), olive oil (extra virgin olive oil), tomato juice (Tomato juice from concentrate, sugar, salt), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), black pepper, sun-dried tomato (sun-dried tomato (non-EU), sunflower oil, salt, garlic, wine vinegar, acidity regulator (E270)), rosemary, bay leaf (Bay leaf), salt (Salt, iodine (2.5 mg/100g), anti-caking agent (E535)), soft brown sugar (Sugar and cane sugar syrup), lemon juice (lemon juice made from concentrate (non EU).), basil (basil), rocket (Rocket), flat-leaf parsley (flatparsley). Hiilijalanjälki: 0.79 kg CO2e / annos",
     "nutrition": "Energy 544kJ, energy 130kcal, fat 6.8g, of which saturated fat 1.2g, carbohydrate <0.5g, of which sugars <0.5g, protein 17g, salt 0.57g, fibre 0.2g, lactose <0.01g.",
     "meta": {
      "0": [
@@ -73,18 +70,15 @@
    },
    {
     "name": "Steamed vegetables",
-    "ingredients": "Zucchini, pea (pea), cauliflower (cauliflower (100%)), carrot (carbo-peeled carrot (100%)). Hiilijalanjälki: 0.14 kg CO2e / annos",
-    "nutrition": "Energy 154kJ, energy 37kcal, fat <0.5g, of which saturated fat <0.1g, carbohydrate 4.9g, of which sugars 3.7g, protein 2.2g, salt 0.02g, fibre 2.1g, lactose 0g.",
+    "ingredients": "Carrot (carbo-peeled carrot (100%)), green beans (green bean (100%, EU and non-EU)), pea (pea)",
+    "nutrition": "Energy 193kJ, energy 47kcal, fat 0.5g, of which saturated fat 0.1g, carbohydrate 6.1g, of which sugars 4.3g, protein 2.7g, salt 0.02g, fibre 3.0g.",
     "meta": {
      "0": [
       "G",
-      "Veg",
-      "Ilmastovalinta"
+      "Veg"
      ],
      "1": [],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": [],
@@ -125,9 +119,9 @@
     }
    },
    {
-    "name": "Vegetable hash & pickled lingonberries",
-    "ingredients": "OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), pulled soya strips (Water, SOY PROTEIN (38 %), rapeseed oil, lemon juice, spices (including paprika, cumin), onion, salt, garlic, apple extract, brown sugar, natural flavors.), water, onion (onion (Poland)), carrot (Carrot (10x10x50 mm), yellow carrot (7x6x65 mm)), undefined [lingonberry (Lingonberry.), vinegar (Distilled vinegar. Acetic acid content 10%.), water, sugar (sugar (Netherlands))], SOY sauce (Water, soybean* (33 %), seasalt, koji (Aspergillus oryzae). * = Organic.), applesauce (Organic Apple.), canola oil (rapeseed oil), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), soft brown sugar (Sugar and cane sugar syrup), juniper berry, bay leaf (Bay leaf). Hiilijalanjälki: 0.39 kg CO2e / annos",
-    "nutrition": "Energy 488kJ, energy 117kcal, fat 7.0g, of which saturated fat 0.5g, carbohydrate 7.9g, of which sugars 5.4g, protein 5.1g, salt 0.73g, fibre 0.7g, lactose 0g.",
+    "name": "Tofu in peanut sauve",
+    "ingredients": "Tofu (Organic SOYBEANS (67%) (Austria), water.), water, carrot (carrot (100%)), yellow carrot (yellow carrot), leek (Leek (origin: FI/NL/FR/ES). May contain traces of other vegetables.), PEANUT butter (roasted PEANUT 100%. Contains naturally occuring sugars. May contain CASHEWNUTS, ALMONDS and HAZELNUTS.), onion (onion (Poland)), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), apple cider vinegar (Apple cider vinegar. Acetic acid content 6%. Contains sulphites.), cornstarch, canola oil (rapeseed oil), SOY sauce (Water, SOYBEAN PROTEIN HYDROLYZATE, salt.), chili paste (Red chilli 84 %, rice vinegar, sugar, salt.), SESAME oil (Cold pressed, filtered organic SESAME oil.), sugar (sugar (Netherlands)). Hiilijalanjälki: 0.42 kg CO2e / annos",
+    "nutrition": "Energy 484kJ, energy 116kcal, fat 6.9g, of which saturated fat 0.9g, carbohydrate 5.1g, of which sugars 2.4g, protein 7.6g, salt 0.23g, fibre 1.1g, lactose 0g.",
     "meta": {
      "0": [
       "G",
@@ -136,8 +130,10 @@
       "Ilmastovalinta"
      ],
      "1": [
-      "oat",
-      "soybens"
+      "peanuts",
+      "sesame seeds",
+      "soybens",
+      "sulfur dioxide and sulfits"
      ],
      "2": [
       "Ilmastovalinta"
