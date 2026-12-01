@@ -152,9 +152,9 @@
     }
    },
    {
-    "name": "Perch fish balls & dill-lemon sour cream sauce",
-    "ingredients": "Lake FISH ball (PERCH (Perca fluviatilis) caught from Finnish sea area 29 % FAO 27.3.d Baltic Sea, caught MSC certified SHAITHE (Pollachius virens FAO 27 Northeast Atlantic), parsnip, rapeseed oil, potato flakes, lactose free CREAM, lactose free BUTTER, onion, citrus fiber, thickeners (E461, E407a), dill, iodised salt, black pepper.), SOURCREAM (pasteurized CREAM(Finland), starter culture.), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), sugar (sugar (Netherlands)), dill (dill (origin: India or EU)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper. Hiilijalanjälki: 0.67 kg CO2e / annos",
-    "nutrition": "Energy 736kJ, energy 176kcal, fat 13g, of which saturated fat 3.7g, carbohydrate 6.1g, of which sugars 2.4g, protein 9.2g, salt 0.83g, fibre 2.7g, lactose <0.01g.",
+    "name": "Rainbow trout balls with lemon sour cream sauce",
+    "ingredients": "RAINBOW TROUT ball (Cultivated Norwegian RAINBOW TROUT (Oncorhynchus mykiss) 22 %, farmed Norwegian SALMON (Salmo salar) 19 %, caught MSC certified SAITHE (Polachius virens) FAO 27 Northeast Atlantic, potato, rapeseed oil, onion, water, lactose free cream fraiche (pasteurized CREAM, acidity regulator), potato flakes, SOY protein, thickeners (E461, E407a), tomato paste, iodised salt, lemon juice, black pepper, white pepper.), undefined [SOURCREAM (pasteurized CREAM(Finland), starter culture.), YOGHURT (Pasteurized MILK (Finland) and starter culture (asidofilus-bifido)), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), sugar (sugar (Netherlands)), dill (dill), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper]. Hiilijalanjälki: 0.80 kg CO2e / annos",
+    "nutrition": "Energy 795kJ, energy 186kcal, fat 14g, of which saturated fat 3.2g, carbohydrate 5.9g, of which sugars 1.6g, protein 11g, salt 0.82g, fibre 0.8g, lactose <0.01g.",
     "meta": {
      "0": [
       "G",
@@ -164,6 +164,7 @@
      "1": [
       "fish",
       "milk",
+      "soybens",
       "sulfur dioxide and sulfits"
      ],
      "2": []
