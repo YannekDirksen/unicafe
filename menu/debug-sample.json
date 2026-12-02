@@ -4,19 +4,16 @@
   "items": [
    {
     "name": "Cabbage rolls & lingonberry",
-    "ingredients": "Cabbageroll with vegetarian filling (White cabbage (61%), rice, water, carrot, swede, onion, syrup, vegetable oil (rapeseed, canola), salt, vegetable stock powder (iodised salt, spices (onion, carrot, leek, lovage, black pepper), maltodextrin (maize), dextrose, flavourings (umami, parsley, paprika extract), vegetable oil (rapeseed)), coriander. Vegetables 83%), lingonberry (Lingonberry.), lingonberry jam (Lingonberry (EU), sugar, water, thickener (pectin), acidity regulator (citric acid), preservative (potassium sorbate). 100 g of product contains 38 g of lingonberries.), pickle base (Water, invert sugar syrup, distilled vinegar, salt), syrup (Sugar syrup), rosemary. Hiilijalanjälki: 0.34 kg CO2e / annos",
+    "ingredients": "Cabbageroll with vegetarian filling (White cabbage (61%), rice, water, carrot, swede, onion, syrup, vegetable oil (rapeseed, canola), salt, vegetable stock powder (iodised salt, spices (onion, carrot, leek, lovage, black pepper), maltodextrin (maize), dextrose, flavourings (umami, parsley, paprika extract), vegetable oil (rapeseed)), coriander. Vegetables 83%), lingonberry (Lingonberry.), lingonberry jam (Lingonberry (EU), sugar, water, thickener (pectin), acidity regulator (citric acid), preservative (potassium sorbate). 100 g of product contains 38 g of lingonberries.), pickle base (Water, invert sugar syrup, distilled vinegar, salt), syrup (Sugar syrup), rosemary. Hiilijalanjälki: 0.53 kg CO2e / annos",
     "nutrition": "Energy 478kJ, energy 113kcal, fat 2.7g, of which saturated fat 0.3g, carbohydrate 20g, of which sugars 7.9g, protein 1.9g, salt 0.76g, fibre 2.3g.",
     "meta": {
      "0": [
       "G",
       "KELA",
-      "Veg",
-      "Ilmastovalinta"
+      "Veg"
      ],
      "1": [],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": [],
@@ -25,8 +22,8 @@
    },
    {
     "name": "Palak paneer with halloumi",
-    "ingredients": "Spinach (Spinach 100%.), MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), halloumi CHEESE (Pasteurized cow-, sheep- and goatMILK, salt, dried mint, non-animal rennet.), cherry tomato (cherry tomatoes, tomato juice, salt, acidity regulator: citric acid), onion (onion (Poland)), PEANUT (PEANUT (Argentina, China). May contain traces of nuts and sesame seeds.), water, canola oil (rapeseed oil), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), leek (leek (100%)), garam masala seasoning (Spices (ginger, cumin, coriander, cardamom, cinnamon, black pepper, cayenne pepper, cloves), paprika, salt, onion, garlic, sugar.), white wine vinegar (white wine vinegar, antioxidant (potassium hydrogen SULPHITE)), sugar (sugar (Netherlands)), cumin (Cumin.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 1.37 kg CO2e / annos",
-    "nutrition": "Energy 654kJ, energy 157kcal, fat 12g, of which saturated fat 3.6g, carbohydrate 5.0g, of which sugars 3.2g, protein 5.9g, salt 0.75g, fibre 1.8g, lactose <1g.",
+    "ingredients": "Spinach (Spinach 100%.), MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), halloumi CHEESE (Pasteurized cow-, sheep- and goatMILK, salt, dried mint, non-animal rennet.), cherry tomato (cherry tomatoes, tomato juice, salt, acidity regulator: citric acid), onion (onion (Poland)), water, PEANUT (PEANUT (Argentina, China). May contain traces of nuts and sesame seeds.), canola oil (rapeseed oil), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), leek (leek (100%)), garam masala seasoning (Spices (ginger, cumin, coriander, cardamom, cinnamon, black pepper, cayenne pepper, cloves), paprika, salt, onion, garlic, sugar.), sugar (sugar (Netherlands)), cumin (Cumin.), CASHEW NUT (CASHEW NUT. May contain traces of other nuts, peanuts and sesame seeds.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), star anise (Star anise), lemon juice (lemon juice made from concentrate (non EU).), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), syrup (Sugar syrup). Hiilijalanjälki: 1.54 kg CO2e / annos",
+    "nutrition": "Energy 606kJ, energy 145kcal, fat 11g, of which saturated fat 3.6g, carbohydrate 4.8g, of which sugars 3.2g, protein 5.3g, salt 0.78g, fibre 1.3g, lactose <1g.",
     "meta": {
      "0": [
       "G",
@@ -35,7 +32,7 @@
      "1": [
       "milk",
       "peanuts",
-      "sulfur dioxide and sulfits"
+      "tree nuts"
      ],
      "2": []
     },
@@ -46,7 +43,7 @@
    },
    {
     "name": "Meatballs & Creamy Dijon Sauce",
-    "ingredients": "Meatballs (Pork 57%, potato, onion, EGG, water, potato fiber, salt, stabilizer (E450), spices (black, white and cayenne pepper, coriander, turmeric, fenugreek, cumin, fennel, ginger, chili, oregano, garlic), rapeseed oil.), undefined [water, MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), margarine (Vegetable fat (palm oil, coconut fat), rapeseed oil, water, salt, emulsifiers (E471 plant based, E472c, E322 sunflower lecithin), acidity regulators (E330, E500), flavouring, vitamin A, vitamin D2, colour (E160a).), onion (onion (Poland)), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).), sugar (sugar (Netherlands)), black pepper]. Hiilijalanjälki: 0.51 kg CO2e / annos",
+    "ingredients": "Meatballs (Pork 57%, potato, onion, EGG, water, potato fiber, salt, stabilizer (E450), spices (black, white and cayenne pepper, coriander, turmeric, fenugreek, cumin, fennel, ginger, chili, oregano, garlic), rapeseed oil.), undefined [water, MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), margarine (Vegetable fat (palm oil, coconut fat), rapeseed oil, water, salt, emulsifiers (E471 plant based, E472c, E322 sunflower lecithin), acidity regulators (E330, E500), flavouring, vitamin A, vitamin D2, colour (E160a).), onion (onion (Poland)), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).), sugar (sugar (Netherlands)), black pepper]. Hiilijalanjälki: 0.70 kg CO2e / annos",
     "nutrition": "Energy 596kJ, energy 143kcal, fat 11g, of which saturated fat 4.0g, carbohydrate 3.9g, of which sugars 0.9g, protein 7.6g, salt 1.3g, fibre 1.2g, lactose <0.01g.",
     "meta": {
      "0": [
@@ -67,19 +64,16 @@
     }
    },
    {
-    "name": "18 Paahdettuja kasviksia",
-    "ingredients": "Vegetable mix (Carrot (40 %), zucchini (20 %), onion (20 %), paprika (20 %).), red cabbage (red cabbage), green beans (Belgian green bean), canola oil (rapeseed oil), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.04 kg CO2e / annos",
-    "nutrition": "Energy 336kJ, energy 82kcal, fat 6.2g, of which saturated fat 0.5g, carbohydrate 4.1g, of which sugars 3.6g, protein 1.0g, salt 0.34g, fibre 2.2g, lactose 0g.",
+    "name": "Roasted vegetales",
+    "ingredients": "Vegetable mix (Carrot (40 %), zucchini (20 %), onion (20 %), paprika (20 %).), green beans (Belgian green bean), canola oil (rapeseed oil), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), kale (Kale), black pepper (Black pepper cracked)",
+    "nutrition": "Energy 384kJ, energy 94kcal, fat 7.6g, of which saturated fat 0.6g, carbohydrate 4.1g, of which sugars 3.5g, protein 0.9g, salt 0.42g, fibre 2.1g, lactose 0g.",
     "meta": {
      "0": [
       "G",
-      "Veg",
-      "Ilmastovalinta"
+      "Veg"
      ],
      "1": [],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": [],
@@ -92,20 +86,18 @@
   "title": "Metsätalo",
   "items": [
    {
-    "name": "Miso salmon & edamame noodles",
-    "ingredients": "Undefined [asian noodles (WHEAT flour 84%, water, EGG 3%, salt. May contain traces of shellfish, soy, milk and celery.), water, SOYA BEAN (SOY BEANS), leek (Leek (origin: FI/NL/FR/ES). May contain traces of other vegetables.)], RAINBOW TROUT (RAINBOW TROUT, farmed, Finland), undefined [vegetable mix (Pea, broccoli, green bean, SOYBEAN. Beans 40 %. Origin of pea and broccoli is indicated in the best before field.), canola oil (rapeseed oil), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)], undefined [miso paste (water, SOYBEAN, rice, salt), canola oil (rapeseed oil), SOY sauce (Water, SOYBEAN PROTEIN HYDROLYZATE, salt.), mirin (Maltos from maize, fermented rice (35 %), water.), honey (honey)]. Hiilijalanjälki: 0.84 kg CO2e / annos",
-    "nutrition": "Energy 479kJ, energy 115kcal, fat 6.9g, of which saturated fat 1.0g, carbohydrate 4.1g, of which sugars 1.2g, protein 8.7g, salt 0.50g, fibre 0.7g, lactose 0g.",
+    "name": "Miso salmon & Verde vegetables",
+    "ingredients": "RAINBOW TROUT (RAINBOW TROUT, farmed, Finland), undefined [vegetable mix (Pea, broccoli, green bean, SOYBEAN. Beans 40 %. Origin of pea and broccoli is indicated in the best before field.), canola oil (rapeseed oil), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)], undefined [miso paste (water, SOYBEAN, rice, salt), canola oil (rapeseed oil), SOY sauce (Water, SOYBEAN PROTEIN HYDROLYZATE, salt.), mirin (Maltos from maize, fermented rice (35 %), water.), honey (honey)]. Hiilijalanjälki: 0.71 kg CO2e / annos",
+    "nutrition": "Energy 694kJ, energy 166kcal, fat 11g, of which saturated fat 1.6g, carbohydrate 3.4g, of which sugars 2.2g, protein 13g, salt 0.85g, fibre 0.9g, lactose 0g.",
     "meta": {
      "0": [
+      "G",
       "KELA",
       "L"
      ],
      "1": [
-      "cereals containing gluten",
-      "eggs",
       "fish",
-      "soybens",
-      "wheat"
+      "soybens"
      ],
      "2": []
     },
