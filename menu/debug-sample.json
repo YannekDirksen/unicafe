@@ -4,7 +4,7 @@
   "items": [
    {
     "name": "Panang curry",
-    "ingredients": "Coconut milk (coconut extract (75%), water, emulsifier (E471), stabiliser (E466).), vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), water, vegetable mix (pineapple 20% (Costa Rica/Vietnam), carrot, red bell pepper, green bell pepper, bamboo sprout, CELERIAC), chick pea (rehydrated dried chickpeas (EU and non-EU), water, antioxidant (E223 sodium DISULPHITE)), onion (onion (100%)), red currypaste (Water, canola oil, bell pepper, salt, spices (paprika, chili, ginger, coriander, lemongrass, kaffir lime leaf), onion, garlic, spirit vinegar, modified cornstarch, cane sugar, sugar, dextrin, cornstarch, preservatives (E211, E202).), tomato puree (tomato (100 %, Portugal)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), lime juice (lime juice from concentrate (non-EU), preservative (E224 POTASSIUM METABISULPHITE).), lemongrass paste (Lemongrass 47 %, water, vinegar, sugar, salt, thickener, (xanthan gum), acidity regulator (citric acid).), sugar (sugar (Netherlands)), coriander (Coriander 100%), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), canola oil (rapeseed oil). Hiilijalanjälki: 0.43 kg CO2e / annos",
+    "ingredients": "Coconut milk (coconut extract (75%), water, emulsifier (E471), stabiliser (E466).), vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), water, vegetable mix (pineapple 20% (Costa Rica/Vietnam), carrot, red bell pepper, green bell pepper, bamboo sprout, CELERIAC), chick pea (rehydrated dried chickpeas (EU and non-EU), water, antioxidant (E223 sodium DISULPHITE)), onion (onion (100%)), red currypaste (Water, canola oil, bell pepper, salt, spices (paprika, chili, ginger, coriander, lemongrass, kaffir lime leaf), onion, garlic, spirit vinegar, modified cornstarch, cane sugar, sugar, dextrin, cornstarch, preservatives (E211, E202).), tomato puree (tomato (100 %, Portugal)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), lime juice (lime juice from concentrate (non-EU), preservative (E224 POTASSIUM METABISULPHITE).), lemongrass paste (Lemongrass 47 %, water, vinegar, sugar, salt, thickener, (xanthan gum), acidity regulator (citric acid).), sugar (sugar (Netherlands)), coriander (Coriander 100%), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), canola oil (rapeseed oil), lime leaf (dry (makrut) lime leaves). Hiilijalanjälki: 0.43 kg CO2e / annos",
     "nutrition": "Energy 540kJ, energy 129kcal, fat 8.4g, of which saturated fat 3.9g, carbohydrate 6.2g, of which sugars 3.0g, protein 5.6g, salt 0.49g, fibre 1.7g, lactose 0g.",
     "meta": {
      "0": [
@@ -57,7 +57,7 @@
     "meta": {
      "0": [
       "G",
-      "L"
+      "M"
      ],
      "1": [
       "soybens",
@@ -94,20 +94,17 @@
   "items": [
    {
     "name": "Vegetarian kebab balls with raita sauce",
-    "ingredients": "Vegetable ball (Grey peas 41%, tomato, rice, onion, rapeseed oil, potato flakes, rice flour, garlic, herbs (coriander, thyme, oregano), spices (paprika, cumin, black pepper), salt, sugar, stabilizer (E461).), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), cucumber (Cucumber), mint, black pepper. Hiilijalanjälki: 0.38 kg CO2e / annos",
+    "ingredients": "Vegetable ball (Grey peas 41%, tomato, rice, onion, rapeseed oil, potato flakes, rice flour, garlic, herbs (coriander, thyme, oregano), spices (paprika, cumin, black pepper), salt, sugar, stabilizer (E461).), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), cucumber (Cucumber), mint, black pepper. Hiilijalanjälki: 0.57 kg CO2e / annos",
     "nutrition": "Energy 680kJ, energy 163kcal, fat 7.0g, of which saturated fat 0.4g, carbohydrate 17g, of which sugars 2.4g, protein 5.0g, salt 0.93g, fibre 4.3g, lactose 0g.",
     "meta": {
      "0": [
       "G",
-      "Veg",
-      "Ilmastovalinta"
+      "Veg"
      ],
      "1": [
       "soybens"
      ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": {
@@ -152,9 +149,9 @@
     }
    },
    {
-    "name": "Vegan lasagne",
-    "ingredients": "Undefined [crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), water, root vegetable strips (carrot 46% (EU), CELERY 20% (EU), leek 18% (EU), parsnip 16% (EU)), vegan mince (Water, pea protein, rapeseed powder, salt, flavorings and spices (black and white pepper), beetroot juice concentrate, caramelized sugar, carrageenan. Partially defatted rapeseed powder may cause an allergic reaction in consumers who are allergic to mustard and mustard products.), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), cornstarch, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), soft brown sugar (Sugar and cane sugar syrup), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), oregano (Oregano.), basil (Basil.), thyme], undefined [OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), water, WHEAT flour (WHEAT, flour improver (ascorbic acid)), canola oil (rapeseed oil), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)], lasagna sheets (Durum WHEAT flour. May contain traces of soy and mustard.), vegan alternative for cheese (water, palm oil* (24%, non-eu), modified potato starch, potato starch, modified tapioca starch, salt, flavourings, coloring (E160a), acidity regulators (E330, E270). Vegan. *responsibly produced and certified palm oil). Hiilijalanjälki: 0.52 kg CO2e / annos",
-    "nutrition": "Energy 564kJ, energy 134kcal, fat 5.4g, of which saturated fat 0.8g, carbohydrate 16g, of which sugars 3.2g, protein 4.3g, salt 0.55g, fibre 1.4g, lactose 0g.",
+    "name": "Vegan lasagnette",
+    "ingredients": "Undefined [crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), water, root vegetable strips (carrot 46% (EU), CELERY 20% (EU), leek 18% (EU), parsnip 16% (EU)), vegan mince (Water, pea protein, rapeseed powder, salt, flavorings and spices (black and white pepper), beetroot juice concentrate, caramelized sugar, carrageenan. Partially defatted rapeseed powder may cause an allergic reaction in consumers who are allergic to mustard and mustard products.), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), cornstarch, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), soft brown sugar (Sugar and cane sugar syrup), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), oregano (Oregano.), basil (Basil.), thyme], undefined [OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), water, WHEAT flour (WHEAT, flour improver (ascorbic acid)), canola oil (rapeseed oil), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)], wholewheat pasta lasagnette (Wholemeal durum WHEAT), vegan alternative for cheese (water, palm oil* (24%, non-eu), modified potato starch, potato starch, modified tapioca starch, salt, flavourings, coloring (E160a), acidity regulators (E330, E270). Vegan. *responsibly produced and certified palm oil). Hiilijalanjälki: 0.52 kg CO2e / annos",
+    "nutrition": "Energy 563kJ, energy 134kcal, fat 5.5g, of which saturated fat 0.8g, carbohydrate 16g, of which sugars 3.3g, protein 4.6g, salt 0.55g, fibre 2.1g, lactose 0g.",
     "meta": {
      "0": [
       "KELA",
