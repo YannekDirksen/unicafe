@@ -95,13 +95,24 @@
     }
    },
    {
-    "name": "Baguette bar",
-    "ingredients": "",
-    "nutrition": "",
+    "name": "Ratatouille with Asian tofu & harissa",
+    "ingredients": "Vegetable mix (tomato (30%), zucchini (30%), onion (14%), yellow pepper (10%), red pepper (8%), green pepper (8%)), tofu dices (Tofu* (SOYbeans* and water), gluten free SOY sauce* (SOYbeans*, WHEAT* and salt), water, flavor extract mixture (garlic*, lemon*, coriander*, ginger* and chili*), rapeseed oil*, paprika powder* and turmeric powder*. *organic ingredient), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), chick pea (rehydrated dried chickpeas (EU and non-EU), water, antioxidant (E223 sodium DISULPHITE)), water, tomato puree (tomato (100 %, Portugal)), lemon, canola oil (rapeseed oil), parsley, white balsamic vinegar (white wine vinegar, grape juice concentrate, antioxidant (E228 potassium hydrogen SULPHITE)), harissa paste (Red chili pepper (86%), salt, garlic, coriander, caraway, acidity regulator (citric acid).), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), thyme, black pepper. Hiilijalanjälki: 0.23 kg CO2e / annos",
+    "nutrition": "Energy 341kJ, energy 82kcal, fat 4.0g, of which saturated fat 0.5g, carbohydrate 5.2g, of which sugars 2.9g, protein 5.2g, salt 0.51g, fibre 1.7g, lactose 0g.",
     "meta": {
-     "0": [],
-     "1": [],
-     "2": []
+     "0": [
+      "G",
+      "KELA",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "soybens",
+      "sulfur dioxide and sulfits",
+      "wheat"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
     },
     "price": {
      "value": {
@@ -112,7 +123,7 @@
       "student_hyy": "3.10",
       "graduate_hyy": "6.35"
      },
-     "name": "Lounas"
+     "name": "Vegaanilounas"
     }
    }
   ]
