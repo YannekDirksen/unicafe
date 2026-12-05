@@ -63,24 +63,20 @@
     }
    },
    {
-    "name": "Mediterranean Vegetable Patties & Chermoula Sauce",
-    "ingredients": "Vegetable patty (Vegetables 81% (chickpeas, bell pepper, tomatoes, eggplant, zucchini, onion), MÖ Greek (OAT, coconut fat, modified starch, salt, potato protein, calcium, flavoring), gluten-free breading (rice flour, potato starch, tapioca starch, corn starch, dextrose, sugar, yeast, salt, psyllium fiber), rapeseed oil, potato flakes, garlic, stabilizer (E461), cane sugar, salt, thyme, rosemary, oregano, black pepper, fennel.), SOY snack (44.4 %) (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), seasoning paste (Sunflower oil, coriander (25%), parsley (23%), chilli pepper, potato flakes, wine vinegar, salt, potato starch, acidity regulator (E330, E270), garlic (0.6%), flavouring, cumin.), lime juice (lime juice from concentrate (non-EU), preservative (E224 POTASSIUM METABISULPHITE).), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.41 kg CO2e / annos",
-    "nutrition": "Energy 584kJ, energy 140kcal, fat 6.1g, of which saturated fat 1.4g, carbohydrate 15g, of which sugars 3.2g, protein 4.9g, salt 0.90g, fibre 4.0g, lactose 0g.",
+    "name": "Vegetable&bean croquettes, chermoula pesto dip",
+    "ingredients": "Vegetable-bean croquet (Carrot, parsnip, faba bean (Finland), rapeseed oil, onion, kidneybean * 6 %, green bean ** 6 %, sunflower seed, leek, pea protein, thickeners (E461, E407a), iodized salt, garlic, black pepper.), seasoning paste (Sunflower oil, coriander (25%), parsley (23%), chilli pepper, potato flakes, wine vinegar, salt, potato starch, acidity regulator (E330, E270), garlic (0.6%), flavouring, cumin.), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), lime juice (lime juice from concentrate (non-EU), preservative (E224 POTASSIUM METABISULPHITE).), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper. Hiilijalanjälki: 0.67 kg CO2e / annos",
+    "nutrition": "Energy 630kJ, energy 150kcal, fat 10g, of which saturated fat 0.7g, carbohydrate 7.3g, of which sugars <0.5g, protein 6.1g, salt 0.90g, fibre 3.7g, lactose 0g.",
     "meta": {
      "0": [
+      "G",
       "KELA",
-      "Veg",
-      "Ilmastovalinta"
+      "Veg"
      ],
      "1": [
-      "cereals containing gluten",
-      "oat",
       "soybens",
       "sulfur dioxide and sulfits"
      ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": {
