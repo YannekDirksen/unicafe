@@ -90,14 +90,15 @@
   "items": [
    {
     "name": "Vegetable - quinoa patties with mango youghurt",
-    "ingredients": "Vegetable patty (Carrot *, chickpea, gluten free breadcrumbs (rice flour, chickpea flour, corn starch, dextrose), cooked quinoa ** 8 % (water, quinoa), rapeseed oil, water, spinach, swede, SOY protein, potato flake, coconut milk powder (coconut milk, maltodextrin), leek, parsnip, thickeners (E461, E407a), corn starch, potato fiber, iodised salt, sugar, spices (garlic, coriander, jeera, parsley), dextrose, flavour.), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), mango mash (mango (100 %, non-EU)), sugar (Sugar), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.92 kg CO2e / annos",
-    "nutrition": "Energy 606kJ, energy 145kcal, fat 6.1g, of which saturated fat 1.2g, carbohydrate 17g, of which sugars 7.7g, protein 5.0g, salt 1.9g, fibre 2.8g, lactose 0g.",
+    "ingredients": "Vegetable patty (Carrot *, chickpea, gluten free breadcrumbs (rice flour, chickpea flour, corn starch, dextrose), cooked quinoa ** 8 % (water, quinoa), rapeseed oil, water, spinach, swede, SOY protein, potato flake, coconut milk powder (coconut milk, maltodextrin), leek, parsnip, thickeners (E461, E407a), corn starch, potato fiber, iodised salt, sugar, spices (garlic, coriander, jeera, parsley), dextrose, flavour.), OAT snack (water, gluten-free OAT flour 8 %, sugar, modified starch, rapeseed oil, calcium, salt, flavourings, acidity regulators (malic acid, sodium citrates), vitamins (riboflavin (B2), B12, D2), iodine, starter culture, Lactobacillus acidophilus, Bifidobacterium sp.), mango mash (mango (100 %, non-EU)), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), sugar (Sugar), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.92 kg CO2e / annos",
+    "nutrition": "Energy 603kJ, energy 144kcal, fat 6.0g, of which saturated fat 1.2g, carbohydrate 17g, of which sugars 7.7g, protein 4.5g, salt 1.9g, fibre 2.5g, lactose 0g.",
     "meta": {
      "0": [
       "G",
       "Veg"
      ],
      "1": [
+      "oat",
       "soybens"
      ],
      "2": []
