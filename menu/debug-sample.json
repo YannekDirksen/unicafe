@@ -155,35 +155,6 @@
     }
    },
    {
-    "name": "Chicken korma",
-    "ingredients": "Crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), chicken roast strips (chicken thigh, rapeseed oil. Origin of chicken Finland. 118 g of meat have been used for 100 g of product), Turkish YOGHURT (pasteurised MILK and CREAM, MILK powder, starter culture.), onion (onion (Poland)), water, coconut cream (coconut extract (80%), water.), canola oil (rapeseed oil), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), tomato puree (tomato (100 %, Portugal)), ALMOND (ALMOND (Spain). May contain traces of other nuts, peanuts and sesame seeds.), sugar (sugar (Netherlands)), cornstarch, crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), cumin (Cumin.), paprika powder (Paprika), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), chili powder (Chilli pepper, anti-caking agent (silicon dioxide).), turmeric (Turmeric), cardamom (Cardamom.), coriander (Coriander.). Hiilijalanjälki: 0.58 kg CO2e / annos",
-    "nutrition": "Energy 572kJ, energy 138kcal, fat 9.7g, of which saturated fat 3.0g, carbohydrate 5.4g, of which sugars 3.9g, protein 7.0g, salt 0.24g, fibre 0.9g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "L"
-     ],
-     "1": [
-      "almond",
-      "milk",
-      "tree nuts"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Lounas"
-    }
-   },
-   {
     "name": "Steamed rice",
     "ingredients": "Water, rice (parboiled long-grain rice). Hiilijalanjälki: 0.27 kg CO2e / annos",
     "nutrition": "Energy 497kJ, energy 117kcal, fat 0.6g, of which saturated fat 0.2g, carbohydrate 25g, of which sugars <0.5g, protein 2.5g, salt <0.01g, fibre 0.5g, lactose 0g.",
@@ -198,6 +169,30 @@
     "price": {
      "value": [],
      "name": "Lisäke"
+    }
+   },
+   {
+    "name": "Chocolate mousse",
+    "ingredients": "Vegetable fat mix (water, fully hydrogenated vegetable oils (coconut, rapeseed), maltodextrin, sugar, emulsifier (E472e, E435), stabilisers (E464, xanthan gum), acidity regulator (potassium hydroxide), salt, flavouring, colour (carotenes).), OAT fraiche (water, fully hydrogenated coconut oil, gluten-free OAT flour 5 %, faba bean protein, rapeseed oil, sugar, calcium, emulsifier (E472e), salt, vitamins (riboflavin (B2), B12, D2), iodine, starter culture, Lactobacillus acidophilus, Bifidobacterium sp.), dark chocolate (Sugar, cocoa mass* (non-EU), cocoa butter* (non-EU), emulsifier (lecithin). Cocoa solids 50 % minimum. May contain traces of MILK POWDER, HAZELNUTS and ALMONDS. *Rainforest Alliance Certified. Find out more at ra.org), vanilla sugar (Sugar, icing sugar, vanilla (0,8%), potato starch, flavouring.), chocolate sauce. Hiilijalanjälki: 0.06 kg CO2e / annos",
+    "nutrition": "Energy 1188kJ, energy 287kcal, fat 24g, of which saturated fat 19g, carbohydrate 16g, of which sugars 12g, protein 2.0g, salt 0.07g, fibre <0.1g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "oat"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": {
+      "normal": "1.50"
+     },
+     "name": "Jälkiruoka"
     }
    }
   ]
