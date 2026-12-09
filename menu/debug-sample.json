@@ -119,37 +119,6 @@
     }
    },
    {
-    "name": "Macaroni casserole",
-    "ingredients": "Water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), macaroni (WHEAT, DURUM WHEAT FLOUR, water.), vegan mince (Water, pea protein, rapeseed powder, salt, flavorings and spices (black and white pepper), beetroot juice concentrate, caramelized sugar, carrageenan. Partially defatted rapeseed powder may cause an allergic reaction in consumers who are allergic to mustard and mustard products.), onion (onion (Poland)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), paprika powder (Paprika), black pepper. Hiilijalanjälki: 0.35 kg CO2e / annos",
-    "nutrition": "Energy 464kJ, energy 111kcal, fat 4.1g, of which saturated fat 0.4g, carbohydrate 14g, of which sugars 1.0g, protein 4.3g, salt 0.48g, fibre 0.8g, lactose 0g.",
-    "meta": {
-     "0": [
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "cereals containing gluten",
-      "oat",
-      "wheat"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
     "name": "Sausage stroganoff",
     "ingredients": "Water, cubed sausage (chicken, water, mechanically separated poultry (Finland), potato starch, poultry fat, salt (salt, iodine), potassium chloride, stabilizer E 450, dextrose, antioxidant E 301, flavors (incl. nutmeg, paprika), preservative sodium nitrite.  Origin of chicken Finland), onion (onion (Poland)), pickled cucumber dices (Cherkins (EU), water, vinegar, salt, sugar, preservatives (E211,E202), stabilizer (E509), aromas (MUSTARD SEED), sweetener (saccharin).), tomato puree (tomato (100 %, Portugal)), smetana (pasteurised CREAM, starter culture), margarine (Vegetable fat (palm oil, coconut fat), rapeseed oil, water, salt, emulsifiers (E471 plant based, E472c, E322 sunflower lecithin), acidity regulators (E330, E500), flavouring, vitamin A, vitamin D2, colour (E160a).), WHEAT flour (WHEAT, flour improver (ascorbic acid)), black pepper. Hiilijalanjälki: 0.54 kg CO2e / annos",
     "nutrition": "Energy 412kJ, energy 99kcal, fat 6.9g, of which saturated fat 2.6g, carbohydrate 4.6g, of which sugars 1.8g, protein 4.2g, salt 0.64g, fibre 0.8g, lactose <0.01g.",
@@ -196,6 +165,30 @@
     "price": {
      "value": [],
      "name": "Lisäke"
+    }
+   },
+   {
+    "name": "Gingerbread - Chocolate mousse",
+    "ingredients": "Vegetable fat mix (water, fully hydrogenated vegetable oils (coconut, rapeseed), maltodextrin, sugar, emulsifier (E472e, E435), stabilisers (E464, xanthan gum), acidity regulator (potassium hydroxide), salt, flavouring, colour (carotenes).), plantbased cream cheese (water, coconut oil (29%), starch, bamboo fiber, modified starch, lentil protein, sea salt, dextrose, thickener: locust bean gum, acidity regulator: lactic acid, flavorings, color: beta-carotene, olive extract, vitamin B12.), dark chocolate (Sugar, cocoa mass* (non-EU), cocoa butter* (non-EU), emulsifier (lecithin). Cocoa solids 50 % minimum. May contain traces of MILK POWDER, HAZELNUTS and ALMONDS. *Rainforest Alliance Certified. Find out more at ra.org), vanilla sugar (Sugar, icing sugar, vanilla (0,8%), potato starch, flavouring.), gingerbread (WHEAT flour, sugar, vegetable oils (palm*, rapeseed, cocos), syrup, baking powder (sodium carbonate), cinnamon, salt, ginger 0,3%, clove.*Manufactured by certified producers on a sustainable basis.), icing sugar (Sugar and potato starch 2%), lingonberry (Finnish lingonberries). Hiilijalanjälki: 0.10 kg CO2e / annos",
+    "nutrition": "Energy 1326kJ, energy 320kcal, fat 28g, of which saturated fat 24g, carbohydrate 16g, of which sugars 11g, protein 1.2g, salt 0.32g, fibre 0.6g, lactose 0g.",
+    "meta": {
+     "0": [
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "cereals containing gluten",
+      "wheat"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": {
+      "normal": "1.50"
+     },
+     "name": "Jälkiruoka"
     }
    }
   ]
