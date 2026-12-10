@@ -95,20 +95,19 @@
   "items": [
    {
     "name": "Mustard-sugar salmon and wasabi sour cream sauce",
-    "ingredients": "RAINBOW TROUT (RAINBOW TROUT, farmed, Finland), SOURCREAM (pasteurised CREAM, starter culture), breadcrumbs (WHEAT FLOUR (96%), salt, yeast, sugar, unhardened vegetable fat), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), soft brown sugar (Sugar and cane sugar syrup), flat-leaf parsley (flatparsley), BUTTER (pasteurised CREAM, salt), wasabi paste (Horseradish (37%), humectant (sorbitol), sunflower oil, salt, water, Japanese wasabi (2.3%), MUSTARD EXTRACT (contains MUSTARD and SULPHITE), acidity regulator (citric acid), turmeric, color (brilliant blue fcf).), salt (Sea salt, anti-caking agent (E535 EU)), black pepper, sugar (sugar (Netherlands)). Hiilijalanjälki: 0.91 kg CO2e / annos",
-    "nutrition": "Energy 714kJ, energy 171kcal, fat 11g, of which saturated fat 4.1g, carbohydrate 8.5g, of which sugars 4.0g, protein 9.7g, salt 0.98g, fibre 0.2g, lactose 0g.",
+    "ingredients": "RAINBOW TROUT (RAINBOW TROUT, farmed, Finland), SOURCREAM (pasteurised CREAM, starter culture), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), soft brown sugar (Sugar and cane sugar syrup), wasabi paste (Horseradish (37%), humectant (sorbitol), sunflower oil, salt, water, Japanese wasabi (2.3%), MUSTARD EXTRACT (contains MUSTARD and SULPHITE), acidity regulator (citric acid), turmeric, color (brilliant blue fcf).), salt (Sea salt, anti-caking agent (E535 EU)), black pepper, sugar (sugar (Netherlands)). Hiilijalanjälki: 0.90 kg CO2e / annos",
+    "nutrition": "Energy 632kJ, energy 151kcal, fat 10g, of which saturated fat 3.5g, carbohydrate 4.7g, of which sugars 4.4g, protein 10g, salt 1.0g, fibre 0.1g, lactose 0g.",
     "meta": {
      "0": [
+      "G",
       "KELA",
       "L"
      ],
      "1": [
-      "cereals containing gluten",
       "fish",
       "milk",
       "mustard",
-      "sulfur dioxide and sulfits",
-      "wheat"
+      "sulfur dioxide and sulfits"
      ],
      "2": []
     },
@@ -191,6 +190,8 @@
     "nutrition": "Energy 317kJ, energy 76kcal, fat 2.9g, of which saturated fat 0.2g, carbohydrate 12g, of which sugars 0.8g, protein 1.0g, salt 0.56g, fibre 0.3g, lactose 0g.",
     "meta": {
      "0": [
+      "G",
+      "Veg",
       "Ilmastovalinta"
      ],
      "1": [
