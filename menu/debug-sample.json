@@ -3,13 +3,58 @@
   "title": "Olivia staff restaurant",
   "items": [
    {
-    "name": "Chili con Unlimited Jauhis",
-    "ingredients": "Crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), vegan mince (Water, pea protein, rapeseed powder, salt, flavorings and spices (black and white pepper), beetroot juice concentrate, caramelized sugar, carrageenan. Partially defatted rapeseed powder may cause an allergic reaction in consumers who are allergic to mustard and mustard products.), water, kidney bean (rehydrated dried kidney beans (non-EU), water, salt, antioxidant (E300)), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), canola oil (rapeseed oil), sugar (sugar (Netherlands)), smoked paprika powder, chopped chili (100% chopped red chilli), cocoa powder (cocoa powder, acidity regulator (potassium hydroxide, potassium carbonates).), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), chili powder (Chilli pepper, anti-caking agent (silicon dioxide).), black pepper, cornstarch. Hiilijalanjälki: 0.43 kg CO2e / annos",
-    "nutrition": "Energy 277kJ, energy 66kcal, fat 1.6g, of which saturated fat 0.1g, carbohydrate 6.7g, of which sugars 3.5g, protein 5.6g, salt 0.75g, fibre 1.7g, lactose 0g.",
+    "name": "Pulled oats sauce",
+    "ingredients": "Crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), water, root vegetable strips (carrot 46% (EU), CELERY 20% (EU), leek 18% (EU), parsnip 16% (EU)), pulled OATS (water, OAT 20 % (gluten free whole grain OAT flour, gluten free OAT bran), pea protein, faba bean protein, rapeseed oil.), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), cornstarch, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), soft brown sugar (Sugar and cane sugar syrup), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), oregano (Oregano.), thyme, basil (Basil.). Hiilijalanjälki: 0.28 kg CO2e / annos",
+    "nutrition": "Energy 382kJ, energy 91kcal, fat 3.7g, of which saturated fat 0.3g, carbohydrate 7.8g, of which sugars 4.2g, protein 5.1g, salt 0.55g, fibre 2.5g, lactose 0g.",
     "meta": {
      "0": [
       "G",
       "KELA",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "celery",
+      "oat",
+      "sulfur dioxide and sulfits"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": [],
+     "name": "Buffet"
+    }
+   },
+   {
+    "name": "Lime chicken skewers",
+    "ingredients": "Chicken fillet (chicken fillet (85 %), water, rapeseed oil, iodised seasalt. Origin of chicken Finland), YOGHURT (Pasteurized MILK (Finland) and starter culture (asidofilus-bifido)), zucchini, avocado (avocado (Peru), salt, antioxidant (E300), acidity regulator (E330)), lime, canola oil (rapeseed oil), SOY sauce (Water, SOYBEAN PROTEIN HYDROLYZATE, salt.), parsley, chili paste (Red chilli 84 %, rice vinegar, sugar, salt.), honey (honey), vinegar with honey and apple, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper, lemon juice (lemon juice made from concentrate (non EU).), syrup (Sugar syrup), flat-leaf parsley (flatparsley). Hiilijalanjälki: 0.74 kg CO2e / annos",
+    "nutrition": "Energy 466kJ, energy 111kcal, fat 7.1g, of which saturated fat 1.3g, carbohydrate 2.8g, of which sugars 2.1g, protein 8.9g, salt 0.62g, fibre 0.9g, lactose <0.01g.",
+    "meta": {
+     "0": [
+      "G",
+      "KELA",
+      "L"
+     ],
+     "1": [
+      "milk",
+      "soybens"
+     ],
+     "2": []
+    },
+    "price": {
+     "value": [],
+     "name": "Buffet"
+    }
+   },
+   {
+    "name": "Potato wedges",
+    "ingredients": "Potato wedges (potato), canola oil (rapeseed oil), salt (Sea salt, anti-caking agent (E535 EU)). Hiilijalanjälki: 0.18 kg CO2e / annos",
+    "nutrition": "Energy 335kJ, energy 80kcal, fat 2.1g, of which saturated fat 0.2g, carbohydrate 13g, of which sugars <0.5g, protein 1.6g, salt 0.19g, fibre 0.8g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
       "Veg",
       "Ilmastovalinta"
      ],
@@ -24,64 +69,21 @@
     }
    },
    {
-    "name": "Crispy rye fish & tzatziki",
-    "ingredients": "FISH fillet, Turkish YOGHURT (pasteurised MILK and CREAM, MILK powder, starter culture.), cucumber (Cucumber), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), dill (dill (origin: India or EU)), lemon peels (lemon peel 100%), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), olive oil (extra virgin olive oil). Hiilijalanjälki: 1.22 kg CO2e / annos",
-    "nutrition": "Energy 741kJ, energy 177kcal, fat 8.3g, of which saturated fat 2.0g, carbohydrate 16g, of which sugars 1.6g, protein 9.2g, salt 0.71g, fibre 1.0g, lactose 0g.",
-    "meta": {
-     "0": [
-      "KELA",
-      "L"
-     ],
-     "1": [
-      "barley",
-      "cereals containing gluten",
-      "fish",
-      "milk",
-      "mustard",
-      "oat",
-      "rye",
-      "sulfur dioxide and sulfits",
-      "wheat"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": [],
-     "name": "Buffet"
-    }
-   },
-   {
-    "name": "Chicken meatballs and salsa",
-    "ingredients": "Chicken meatballs (chicken meat (62 % raised and slaughtered in Finland), potato, EGG, water, dried onion, potato fibre, salt, stabilizer (E450), spices (black pepper, allspice), rapeseed oil.), undefined [tomato, tacosauce (tomato purée (water, tomato concentrate) (69,6 %) (non-EU), tomato, onion, jalapeño chilli, wine vinegar, salt, sugar, stabilisers (E412, E415)), onion (onion (Poland)), flat-leaf parsley (Leaf parsley 100%), leek (Leek (origin: FI/NL/FR/ES). May contain traces of other vegetables.), cherry tomato (cherry tomatoes, tomato juice, salt, acidity regulator: citric acid)], vinaigrette (rapeseed oil (EU), white wine vinegar, water, sugar, SOY product (water, SOY PROTEIN hydrolysate, salt, glucose-fructose syrup, preservatives E211 and E202), ginger product (5%)(ginger, vinegar, SOYBEAN oil, sugar, salt, acidity regulators E330 and E300), chili product (5%)(red chilli, salt, preservatives E260 and E202, antioxidant E300), preservatives (E202, E211), thickeners (E415), sesame flavouring), tomato juice (Tomato juice from concentrate, sugar, salt), rapeseed oil (rapeseed oil (seed: eu)), BBQ sauce (Sugar, water, sugar cane molasses, tomato pure, syrup, modified corn starch, spices (onion, garlic), salt, potato starch, preservatives (E211, E202), flavours (t.ex smoke), colour (E150c), stabilizer (E415)), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), SESAME SEED (White SESAME seed). Hiilijalanjälki: 0.79 kg CO2e / annos",
-    "nutrition": "Energy 799kJ, energy 191kcal, fat 14g, of which saturated fat 1.7g, carbohydrate 8.2g, of which sugars 3.8g, protein 7.8g, salt 1.3g, fibre 1.5g, lactose 0g.",
+    "name": "Paahdettuja juureksia Ve, G ",
+    "ingredients": "Beetroot wedge (beetroot), carrot (carbo-peeled carrot (100%)), parsnip (hand-peeled parsnips (100%)), flat-leaf parsley, syrup (Sugar syrup), white balsamic vinegar (white wine vinegar, grape juice concentrate, antioxidant (E228 potassium hydrogen SULPHITE)), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), thyme. Hiilijalanjälki: 0.03 kg CO2e / annos",
+    "nutrition": "Energy 248kJ, energy 59kcal, fat <0.5g, of which saturated fat <0.1g, carbohydrate 11g, of which sugars 9.2g, protein 0.8g, salt 0.12g, fibre 3.3g, lactose 0g.",
     "meta": {
      "0": [
       "G",
-      "M"
+      "Veg",
+      "Ilmastovalinta"
      ],
      "1": [
-      "eggs",
-      "sesame seeds",
-      "soybens"
+      "sulfur dioxide and sulfits"
      ],
-     "2": []
-    },
-    "price": {
-     "value": [],
-     "name": "Buffet"
-    }
-   },
-   {
-    "name": "Herb potato",
-    "ingredients": "Potato (potato), canola oil (rapeseed oil), olive oil (extra virgin olive oil), flat-leaf parsley (Leaf parsley 100%), salt (Sea salt, anti-caking agent (E535 EU)), paprika powder (Paprika ground), oregano (Oregano), rosemary, thyme (Thyme), black pepper (Black pepper cracked)",
-    "nutrition": "Energy 613kJ, energy 148kcal, fat 9.0g, of which saturated fat 1.0g, carbohydrate 14g, of which sugars 0.5g, protein 1.7g, salt 0.57g, fibre 0.9g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "Veg"
-     ],
-     "1": [],
-     "2": []
+     "2": [
+      "Ilmastovalinta"
+     ]
     },
     "price": {
      "value": [],
@@ -94,47 +96,45 @@
   "title": "Metsätalo",
   "items": [
    {
-    "name": "Mustard-sugar salmon and wasabi sour cream sauce",
-    "ingredients": "RAINBOW TROUT (RAINBOW TROUT, farmed, Finland), SOURCREAM (pasteurised CREAM, starter culture), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), soft brown sugar (Sugar and cane sugar syrup), wasabi paste (Horseradish (37%), humectant (sorbitol), sunflower oil, salt, water, Japanese wasabi (2.3%), MUSTARD EXTRACT (contains MUSTARD and SULPHITE), acidity regulator (citric acid), turmeric, color (brilliant blue fcf).), salt (Sea salt, anti-caking agent (E535 EU)), black pepper, sugar (sugar (Netherlands)). Hiilijalanjälki: 0.90 kg CO2e / annos",
-    "nutrition": "Energy 632kJ, energy 151kcal, fat 10g, of which saturated fat 3.5g, carbohydrate 4.7g, of which sugars 4.4g, protein 10g, salt 1.0g, fibre 0.1g, lactose 0g.",
+    "name": "TexMex seed balls and Arrabiatta sauce",
+    "ingredients": "Vegetable ball (Rehydrated pea protein (EU) 41 %, rapeseed oil, water, onion, gluten-free breadcrumbs (rice flour, chickpea flour, corn starch, dextrose), seeds (EU and non-EU) 6 % (sunflower seeds, pumpkin seeds), gluten free OAT, spices (e.g. paprika, cumin, chili powder), sugar, thickening agents (E461, E407a), fiber (citrus), lemon juice concentrate, iodised salt, flavour.), undefined [crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), water, onion (onion (Poland)), canola oil (rapeseed oil), tomato puree (tomato), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), smoked paprika powder, chopped chili (100% chopped red chilli), sugar (sugar (Netherlands)), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.60 kg CO2e / annos",
+    "nutrition": "Energy 776kJ, energy 186kcal, fat 12g, of which saturated fat 0.9g, carbohydrate 12g, of which sugars 3.7g, protein 7.8g, salt 0.67g, fibre 2.8g, lactose 0g.",
     "meta": {
      "0": [
       "G",
-      "KELA",
-      "L"
+      "Veg"
      ],
      "1": [
-      "fish",
-      "milk",
-      "mustard",
+      "oat",
       "sulfur dioxide and sulfits"
      ],
      "2": []
     },
     "price": {
      "value": {
-      "student": "5.30",
-      "graduate": "8.75",
-      "contract": "8.90",
-      "normal": "11.50",
-      "student_hyy": "5.30",
-      "graduate_hyy": "8.75"
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
      },
-     "name": "Päivän erikoinen"
+     "name": "Vegaanilounas"
     }
    },
    {
-    "name": "Falafel balls & Herb sauce",
-    "ingredients": "Falafel ball (Chickpeas (50 %), onions, rapeseed oil, water, parsley, peperoni peppers, pea protein, coriander, garlic, cumin, thickener (E461, E407a, E508), iodized salt, fermenter (E500), lemon juice, sugar, chili powder, ground black pepper. The country of origin of the chickpea is indicated in connection with the best before labelling.), undefined [rapeseed oil (rapeseed oil (seed: eu)), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), jalapeno slices (jalapeño (Mexico), water, vinegar, salt, firming agent (E509), garlic), flat-leaf parsley (flatparsley), coriander (Coriander 100%), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), smoked paprika powder], mayonnaise (rapeseed oil (Sweden), water, sugar, lemon juice concentrate, modified potato starch, vinegar, salt, MUSTARD aroma, preservative (E202), stabilizer (E415), colour (E160a)), chives (chives (EU)), basil (basil), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.50 kg CO2e / annos",
-    "nutrition": "Energy 1110kJ, energy 268kcal, fat 24g, of which saturated fat 1.7g, carbohydrate 6.6g, of which sugars 0.7g, protein 4.6g, salt 0.89g, fibre 4.6g, lactose 0g.",
+    "name": "Härkisbolognese",
+    "ingredients": "Crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), water, root vegetable strips (carrot 46% (EU), CELERY 20% (EU), leek 18% (EU), parsnip 16% (EU)), härkis broad bean product (water, faba bean 24 % (flour, groats), pea protein, rapeseed oil, thickener (E461), pea fibre, iodised salt, colour (E150a), molasses, natural onion flavouring, modified starch, black pepper. May contain traces of gluten-free oats.), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), shred carrot (carrot), canola oil (rapeseed oil), cornstarch, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), soft brown sugar (Sugar and cane sugar syrup), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), oregano (Oregano.), thyme, basil (Basil.). Hiilijalanjälki: 0.44 kg CO2e / annos",
+    "nutrition": "Energy 371kJ, energy 89kcal, fat 4.4g, of which saturated fat 0.3g, carbohydrate 7.8g, of which sugars 4.4g, protein 3.5g, salt 0.63g, fibre 2.5g, lactose 0g.",
     "meta": {
      "0": [
       "G",
+      "KELA",
       "Veg",
       "Ilmastovalinta"
      ],
      "1": [
-      "mustard",
+      "celery",
       "sulfur dioxide and sulfits"
      ],
      "2": [
@@ -154,19 +154,18 @@
     }
    },
    {
-    "name": "Limonello organic tofu sauce",
-    "ingredients": "Tofu (Organic SOYBEANS (67%) (Austria), water.), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), water, onion (onion (100%)), plantbased cream cheese (water, coconut oil (29%), starch, bamboo fiber, modified starch, lentil protein, sea salt, dextrose, thickener: locust bean gum, acidity regulator: lactic acid, flavorings, color: beta-carotene, olive extract, vitamin B12.), lemon juice, white syrup (Sugar syrup, starch syrup), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), sugar (Sugar), lemon peels (lemon peel 100%), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, turmeric (Turmeric), chili, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper. Hiilijalanjälki: 0.39 kg CO2e / annos",
-    "nutrition": "Energy 593kJ, energy 142kcal, fat 8.9g, of which saturated fat 1.9g, carbohydrate 8.0g, of which sugars 4.9g, protein 7.2g, salt 0.32g, fibre 0.5g, lactose 0g.",
+    "name": "Chicken bolognese",
+    "ingredients": "Crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), chicken mince (chicken), water, carrot (carrot (100%)), CHEESE (CHEESE (pasteurised MILK, salt, starter culture) and anticaking agent (E460).), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), cornstarch, canola oil (rapeseed oil), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), chicken bouillon powder (Dried glucose syrup, salt, flavourings, chicken fat 3.8%, chicken skin and meat powder 1.8%, acid (citric acid, lactic acid), spices (white pepper, turmeric), lovage.), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), sugar (sugar (Netherlands)), basil (Basil.), oregano (Oregano.), black pepper. Hiilijalanjälki: 0.38 kg CO2e / annos",
+    "nutrition": "Energy 390kJ, energy 93kcal, fat 4.8g, of which saturated fat 1.8g, carbohydrate 4.9g, of which sugars 3.4g, protein 7.3g, salt 0.45g, fibre 1.1g, lactose 0g.",
     "meta": {
      "0": [
       "G",
       "KELA",
-      "Veg",
+      "L",
       "Ilmastovalinta"
      ],
      "1": [
-      "oat",
-      "soybens"
+      "milk"
      ],
      "2": [
       "Ilmastovalinta"
@@ -181,36 +180,27 @@
       "student_hyy": "3.10",
       "graduate_hyy": "6.35"
      },
-     "name": "Vegaanilounas"
+     "name": "Lounas"
     }
    },
    {
-    "name": "Christmas porridge",
-    "ingredients": "Water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), rice (Porridge rice (EU)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.17 kg CO2e / annos",
-    "nutrition": "Energy 317kJ, energy 76kcal, fat 2.9g, of which saturated fat 0.2g, carbohydrate 12g, of which sugars 0.8g, protein 1.0g, salt 0.56g, fibre 0.3g, lactose 0g.",
+    "name": "Gluten-free oats ",
+    "ingredients": "Water, OAT groat (gluten free OAT.), canola oil (rapeseed oil). Hiilijalanjälki: 0.04 kg CO2e / annos",
+    "nutrition": "Energy 681kJ, energy 163kcal, fat 8.0g, of which saturated fat 0.9g, carbohydrate 16g, of which sugars <0.5g, protein 4.1g, salt <0.01g, fibre 3.5g.",
     "meta": {
      "0": [
       "G",
-      "Veg",
-      "Ilmastovalinta"
+      "KELA",
+      "Veg"
      ],
      "1": [
       "oat"
      ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
+     "value": [],
+     "name": "Lisäke"
     }
    }
   ]
