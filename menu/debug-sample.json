@@ -1,11 +1,41 @@
 [
  {
-  "title": "Olivia staff restaurant",
+  "title": "Kaivopiha",
   "items": [
    {
-    "name": "Pulled oats sauce",
-    "ingredients": "Crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), water, root vegetable strips (carrot 46% (EU), CELERY 20% (EU), leek 18% (EU), parsnip 16% (EU)), pulled OATS (water, OAT 20 % (gluten free whole grain OAT flour, gluten free OAT bran), pea protein, faba bean protein, rapeseed oil.), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), cornstarch, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), soft brown sugar (Sugar and cane sugar syrup), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), oregano (Oregano.), thyme, basil (Basil.). Hiilijalanjälki: 0.47 kg CO2e / annos",
-    "nutrition": "Energy 382kJ, energy 91kcal, fat 3.7g, of which saturated fat 0.3g, carbohydrate 7.8g, of which sugars 4.2g, protein 5.1g, salt 0.55g, fibre 2.5g, lactose 0g.",
+    "name": "Seitan in spicy kebab sauce bowl",
+    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], iceberg salad (Iceberg lettuce), seitan slices (WHEAT GLUTEN water, onion, potato, corn flour, rapeseed oil, paprika, mushroom, soy sauce (water, SOY PROTEIN hydrolyzate, salt), iodised salt, tomato puree, carrot, garlic, chili, cumin, oregano.), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), mango (mango 100% (Vietnam)), beetroot hummus (Chickpea (Canada), water, beetroot, SESAME SEED PASTE, rapeseed oil, lemon juice, lingonberry syrup, onion, seasalt, sugar, cumin, black pepper, preservative (citric acid potassium sorbate)), sprout salad (Organic sprouts of green peas), pea groats (Pea), kebab sauce (ketchup (tomato paste, sugar, vinegar, modified corn starch, salt, acidity regulator E330, preservatives E211 and E202, cloves, chili), tomato paste, water, rapeseed oil, syrup, salt, sugar, spices (onion, garlic, paprika, black pepper, cayenne, white pepper), potato flour, thickener (E415), preservatives (E202, E211), red wine vinegar, chili), undefined [sunflower seed (sunflower seeds (EU)), pumpkin seed (pumpkin seeds (non-EU))], sprout salad (organic daikon radish (50), red clover (25%) and alfalfa (25%) sprouts). Hiilijalanjälki: 0.56 kg CO2e / annos",
+    "nutrition": "Energy 524kJ, energy 126kcal, fat 4.9g, of which saturated fat 0.6g, carbohydrate 13g, of which sugars 4.5g, protein 7.3g, salt 0.44g, fibre 2.3g, lactose 0g.",
+    "meta": {
+     "0": [
+      "KELA",
+      "Veg"
+     ],
+     "1": [
+      "cereals containing gluten",
+      "oat",
+      "sesame seeds",
+      "soybens",
+      "wheat"
+     ],
+     "2": []
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
+    }
+   },
+   {
+    "name": "Pulled Vego Ragù",
+    "ingredients": "Cherry tomato (cherry tomatoes, tomato juice, salt, acidity regulator: citric acid), pulled soya strips (Water, SOY PROTEIN (38 %), rapeseed oil, lemon juice, spices (including paprika, cumin), onion, salt, garlic, apple extract, brown sugar, natural flavors.), water, vegetable mix (CELERIAC, carrot, leek, CELERY, onion), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), tomato puree (tomato (100 %, Portugal)), onion (onion (100%)), fond (\nWater, salt, flavouring, sugar, onion, stabiliser (xanthan gum), spices.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), canola oil (rapeseed oil), soft brown sugar (Sugar and cane sugar syrup), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), balsamic vinegar (wine vinegar (Italy), grape must concentrate, colour (E150d). Contains SULFITES.), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), thyme, flat-leaf parsley (Leaf parsley 100%), black pepper, oregano (Oregano.), basil (Basil.), bay leaf (Bay leaf). Hiilijalanjälki: 0.42 kg CO2e / annos",
+    "nutrition": "Energy 287kJ, energy 69kcal, fat 2.3g, of which saturated fat 0.1g, carbohydrate 5.8g, of which sugars 4.9g, protein 5.5g, salt 0.83g, fibre 1.2g, lactose <0.01g.",
     "meta": {
      "0": [
       "G",
@@ -15,185 +45,41 @@
      ],
      "1": [
       "celery",
-      "oat",
-      "sulfur dioxide and sulfits"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": [],
-     "name": "Buffet"
-    }
-   },
-   {
-    "name": "Rainbow trout balls & yoghurt sauce",
-    "ingredients": "RAINBOW TROUT ball (Cultivated Norwegian RAINBOW TROUT (Oncorhynchus mykiss) 22 %, farmed Norwegian SALMON (Salmo salar) 19 %, caught MSC certified SAITHE (Polachius virens) FAO 27 Northeast Atlantic, potato, rapeseed oil, onion, water, lactose free cream fraiche (pasteurized CREAM, acidity regulator), potato flakes, SOY protein, thickeners (E461, E407a), tomato paste, iodised salt, lemon juice, black pepper, white pepper.), Turkish YOGHURT (Pasteurised MILK and CREAM (origin: Finland), MILK protein, starter), mayonnaise (water, canola oil (EU), modified potato starch, EGG, sugar, MUSTARD (water, MUSTARD SEED, sugar, vinegar, salt, spices), salt, vinegar, stabiliser (E412), preservative (E202), acidity regulators (E270, E330), colouring (E160a)), iodised salt (Salt, iodine (2.5 mg/100g), anti-caking agent (E535)), syrup (Sugar syrup), lemon peels (lemon peel 100%), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), flat-leaf parsley. Hiilijalanjälki: 0.71 kg CO2e / annos",
-    "nutrition": "Energy 894kJ, energy 210kcal, fat 16g, of which saturated fat 2.9g, carbohydrate 5.8g, of which sugars 0.9g, protein 11g, salt 0.82g, fibre 0.8g, lactose <0.01g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "L"
-     ],
-     "1": [
-      "eggs",
-      "fish",
-      "milk",
-      "mustard",
       "soybens",
       "sulfur dioxide and sulfits"
      ],
-     "2": []
+     "2": [
+      "Ilmastovalinta"
+     ]
     },
     "price": {
-     "value": [],
-     "name": "Buffet"
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
     }
    },
    {
-    "name": "Lime chicken skewers",
-    "ingredients": "Chicken roast cutlett (chicken thigh (85 %), water, rapeseed oil, iodised salt, preservative E 262. Origin of chicken Finland), YOGHURT (Pasteurized MILK (Finland) and starter culture (asidofilus-bifido)), zucchini, lime, canola oil (rapeseed oil), parsley, chili paste (Red chilli 84 %, rice vinegar, sugar, salt.), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper, seasoning (Spices and herbs (onion, garlic, ginger 9%, coriander leaf, red chilli pepper 1%, black pepper), sugar, pineapple juice powder, lime juice, sodium chloride, anti-caking agent (silicon dioxide), paprika extract, lemongrass extract.), sweet chili sauce (Sugar, water, red chili (12 %), vinegar, salt, modified starch, garlic, thickener (xanthan gum), preservative (potassium sorbate), acid (citric acid).), SOY sauce (Water, soybean* (33 %), seasalt, koji (Aspergillus oryzae). * = Organic.), syrup (Sugar syrup), mayonnaise (water, canola oil (EU), modified potato starch, EGG, sugar, MUSTARD (water, MUSTARD SEED, sugar, vinegar, salt, spices), salt, vinegar, stabiliser (E412), preservative (E202), acidity regulators (E270, E330), colouring (E160a)), lemon peels (lemon peel 100%), lemon juice (lemon juice made from concentrate (non EU).), flat-leaf parsley (flatparsley). Hiilijalanjälki: 0.87 kg CO2e / annos",
-    "nutrition": "Energy 474kJ, energy 114kcal, fat 8.0g, of which saturated fat 1.5g, carbohydrate 1.8g, of which sugars 1.8g, protein 8.3g, salt 0.56g, fibre 0.3g, lactose <0.01g.",
+    "name": "Breaded fish fillet bites with miso sour cream sauce",
+    "ingredients": "Breaded FISH (ALASKAN POLLOCK (Theragra chalcogramma, 65%), breading (35 %) (WHEAT flour, rapeseed oil, WHEAT starch, water, salt, yeast, paprika extract). May contain fishbones.), SOURCREAM (pasteurized CREAM(Finland), starter culture.), miso paste (water, SOYBEAN, rice, salt), sugar (sugar (Netherlands)). Hiilijalanjälki: 0.70 kg CO2e / annos",
+    "nutrition": "Energy 619kJ, energy 148kcal, fat 8.0g, of which saturated fat 2.3g, carbohydrate 9.6g, of which sugars 2.8g, protein 9.2g, salt 0.86g, fibre 0g, lactose <0.01g.",
     "meta": {
      "0": [
-      "G",
       "KELA",
       "L"
      ],
      "1": [
-      "eggs",
+      "cereals containing gluten",
+      "fish",
       "milk",
-      "mustard",
-      "soybens"
+      "soybens",
+      "wheat"
      ],
-     "2": []
-    },
-    "price": {
-     "value": [],
-     "name": "Buffet"
-    }
-   },
-   {
-    "name": "Potato wedges",
-    "ingredients": "Potato wedges (potato), canola oil (rapeseed oil), salt (Sea salt, anti-caking agent (E535 EU))",
-    "nutrition": "Energy 335kJ, energy 80kcal, fat 2.1g, of which saturated fat 0.2g, carbohydrate 13g, of which sugars <0.5g, protein 1.6g, salt 0.19g, fibre 0.8g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "Veg"
-     ],
-     "1": [],
-     "2": []
-    },
-    "price": {
-     "value": [],
-     "name": "Buffet"
-    }
-   }
-  ]
- },
- {
-  "title": "Kaivopiha",
-  "items": [
-   {
-    "name": "Vegan bites & fresh tomato salsa bowl",
-    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], vegetable balls (Broad beans, chickpeas, cornstarch, rapeseed oil, rice flour, onion, jalapeno, sugar, coriander, salt, spices (cumin, oregano, black pepper, cumin, paprika, nutmeg, cinnamon), garlic, lime leaves, chili, ginger puree. Vegetable content 89%.), iceberg salad (Iceberg lettuce), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), mango (mango 100% (Vietnam)), beetroot hummus (Chickpea (Canada), water, beetroot, SESAME SEED PASTE, rapeseed oil, lemon juice, lingonberry syrup, onion, seasalt, sugar, cumin, black pepper, preservative (citric acid potassium sorbate)), sprout salad (Organic sprouts of green peas), pea groats (Pea), tomato salsa (Tomato 85 %, red onion, jalapeno 4%, sugar, coriander, iodized salt), undefined [sunflower seed (sunflower seeds (EU)), pumpkin seed (pumpkin seeds (non-EU))], sprout salad (organic daikon radish (50), red clover (25%) and alfalfa (25%) sprouts). Hiilijalanjälki: 0.47 kg CO2e / annos",
-    "nutrition": "Energy 526kJ, energy 126kcal, fat 4.4g, of which saturated fat 0.5g, carbohydrate 15g, of which sugars 4.5g, protein 4.6g, salt 0.33g, fibre 3.2g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "mustard",
-      "oat",
-      "sesame seeds"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Soy bolognese",
-    "ingredients": "Water, vegetable mix (carrot 40% (EU), zucchini 25% (EU), swede 25% (EU), leek 10% (EU)), onion (onion (Poland)), SOY mince (SOYbean, colour: E150d), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch (corn starch (EU)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), soft brown sugar (Sugar and cane sugar syrup), parsley (parsley (100%, EU)), black pepper, oregano (Oregano.), thyme, basil (Basil.). Hiilijalanjälki: 0.32 kg CO2e / annos",
-    "nutrition": "Energy 321kJ, energy 77kcal, fat 3.4g, of which saturated fat 0.3g, carbohydrate 5.3g, of which sugars 2.6g, protein 5.0g, salt 0.70g, fibre 2.7g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "soybens"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Vegan balls, mushroomsauce",
-    "ingredients": "Vegetable ball (Finnish carrot, finnish broad bean, finnish pea, finnish potato, rapeseed oil, finnish onion, bean protein, tomato puree, thickeners (E461, E407a), garlic, basil, iodized salt, vegetable stock (water, sugar, salt, carrot, onion, sunflower oil, maize starch, leek, garlic, flavoring), pea fiber, oregon, black pepper, cayenne.), champignon (champion), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), water, onion (onion (Poland)), cornstarch, canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), thyme, black pepper. Hiilijalanjälki: 0.42 kg CO2e / annos",
-    "nutrition": "Energy 563kJ, energy 135kcal, fat 8.3g, of which saturated fat 0.6g, carbohydrate 8.6g, of which sugars 3.1g, protein 4.2g, salt 0.77g, fibre 2.7g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "oat"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Baguette bar",
-    "ingredients": "",
-    "nutrition": "",
-    "meta": {
-     "0": [],
-     "1": [],
      "2": []
     },
     "price": {
@@ -206,6 +92,24 @@
       "graduate_hyy": "6.35"
      },
      "name": "Lounas"
+    }
+   },
+   {
+    "name": "White rice",
+    "ingredients": "Water, rice (parboiled long-grain rice)",
+    "nutrition": "Energy 497kJ, energy 117kcal, fat 0.6g, of which saturated fat 0.2g, carbohydrate 25g, of which sugars <0.5g, protein 2.5g, salt <0.01g, fibre 0.5g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
+      "KELA",
+      "Veg"
+     ],
+     "1": [],
+     "2": []
+    },
+    "price": {
+     "value": [],
+     "name": "Lisäke"
     }
    }
   ]
