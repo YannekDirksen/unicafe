@@ -3,6 +3,36 @@
   "title": "Metsätalo",
   "items": [
    {
+    "name": "Veggie jalapeno nuggets and Chipotle mayonnaise",
+    "ingredients": "Vegetable nugget (Rehydrated SOY protein (Serbia) 38%, red pepper, rapeseed oil, water, gluten free breadcrumbs (rice flour, chickpea flour, corn starch, salt, dextrose), jalapeno pickle (Mexico) 4,3 % (jalapeno 59 %, water, vinegar, salt, spices), coconut oil, modified starch, starch (pea, corn), fiber (pea), thickeners (E461, E407a), salt, sugar, spices (garlic, nutmeg, white pepper, black pepper, lovage), flavour), undefined [mayonnaise (rapeseed oil (Sweden), water, sugar, lemon juice concentrate, modified potato starch, vinegar, salt, MUSTARD aroma, preservative (E202), stabilizer (E415), colour (E160a)), salsa chipotle (tomato puree (water, concentrated tomato), smoked jalapeno chili (10%), sugar, onion, wine vinegar, salt, canola oil, paprika, oregano, bay leaf, thyme, garlic. May contain traces of mustard.)]. Hiilijalanjälki: 0.49 kg CO2e / annos",
+    "nutrition": "Energy 1232kJ, energy 296kcal, fat 24g, of which saturated fat 3.7g, carbohydrate 12g, of which sugars 2.4g, protein 6.8g, salt 1.2g, fibre 4.5g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "mustard",
+      "soybens"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
+    }
+   },
+   {
     "name": "Kimchi casserole",
     "ingredients": "Fava bean chunks (Fermented fava bean: fava bean (Finland), water, salt.), water, kimchi (Chinese cabbage 57,6%, water, carrot, white radish, sugar, salt, Gochugaru chili, garlic, onion, dried chives, paprika extract, groud ginger. Hot. Pasteurized.), chinese cabbage, white wine vinegar (white wine vinegar, antioxidant (potassium hydrogen SULPHITE)), tomato puree (tomato (100 %, Portugal)), SOY sauce (Sugar syrup 62 %, water, salt, hydrolysed SOY 1,2 %, coloring (E150c), thickeners (E407, E412, E466), citric acid (E330), aroma (ammonium chloride), preservative (E211).), kimchi seasoning (Sea salt, garlic, chili, ginger), chilli sauce (Water, habanero, carrot, onion, sugarcane vinegar, chipotle (4,0%) salt, lime, acidity regulators (acetic acid and citric acid), garlic, passion fruit juice, thickener (xanthan gum).), coriander (Coriander 100%), leek (Leek (origin: FI/NL/FR/ES). May contain traces of other vegetables.), ginger paste (Ginger 86 %, vinegar, sugar, salt, acidity regulator (citric acid, ascorbic acid).), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), sugar (sugar (Netherlands)). Hiilijalanjälki: 0.42 kg CO2e / annos",
     "nutrition": "Energy 201kJ, energy 48kcal, fat 0.6g, of which saturated fat 0.1g, carbohydrate 5.0g, of which sugars 2.5g, protein 5.7g, salt 0.81g, fibre 2.1g, lactose 0g.",
@@ -79,30 +109,6 @@
     "price": {
      "value": [],
      "name": "Lisäke"
-    }
-   },
-   {
-    "name": "Plum quark dessert",
-    "ingredients": "QUARK (pasteurised skim MILK, starter culture.), plum marmalade (Prunes, sugar, thickeners (E 440, E 412, E 410), acidity regulators (E 330, E 333), preservative (E 202). 260 g fruit has been used for 100 g of product. May contain pieces of fruit kernels.), whipping CREAM (CREAM, stabiliser (carrageenan)), sugar (sugar (Netherlands)). Hiilijalanjälki: 0.25 kg CO2e / annos",
-    "nutrition": "Energy 702kJ, energy 168kcal, fat 7.2g, of which saturated fat 4.2g, carbohydrate 17g, of which sugars 16g, protein 7.1g, salt 0.08g, fibre 0.5g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "L",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "milk"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "normal": "1.50"
-     },
-     "name": "Jälkiruoka"
     }
    }
   ]
