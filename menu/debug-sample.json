@@ -117,36 +117,6 @@
   "title": "Kaivopiha",
   "items": [
    {
-    "name": "Seitan & Hoi sin bowl",
-    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], iceberg salad (Iceberg lettuce), seitan slices (WHEAT GLUTEN water, onion, potato, corn flour, rapeseed oil, paprika, mushroom, soy sauce (water, SOY PROTEIN hydrolyzate, salt), iodised salt, tomato puree, carrot, garlic, chili, cumin, oregano.), SOYA BEAN (SOY BEANS), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), orange wedges (Orange), hummus (Chickpea (Canada), water, SESAME SEED PASTE, rapeseed oil, green chili pepper, spinach, lemon juice, garlic, spices (i.a. black pepper), seasalt, sugar, preservative (citric acid, potassium sorbate)), hoisin sauce (water, SOYBEAN PASTE (water, SOYBEAN, WHEAT FLOUR, salt), sugar, SOY SAUCE (water, SOYBEAN, WHEAT FLOUR, salt), ginger, rice wine, salt, SESAME OIL, onion, syrup, corn starch, chili, garlic, vinegar, garlic aroma, preservatives (E202)), undefined [SOY mince (SOYbean, colour: E150d), rapeseed oil (rapeseed oil (seed: eu)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.60 kg CO2e / annos",
-    "nutrition": "Energy 481kJ, energy 115kcal, fat 4.0g, of which saturated fat 0.4g, carbohydrate 12g, of which sugars 3.8g, protein 8.2g, salt 0.64g, fibre 2.3g, lactose 0g.",
-    "meta": {
-     "0": [
-      "KELA",
-      "Veg"
-     ],
-     "1": [
-      "cereals containing gluten",
-      "oat",
-      "sesame seeds",
-      "soybens",
-      "wheat"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
     "name": "Vegan Storganoff",
     "ingredients": "Water, butter beans (rehydrated dried lima beans (EU and non-EU), water, antioxidant (E223 SODIUM DISULFITE)), vegetarian sausage (Water, fermented fava bean 10% (Finland), rapeseed oil, plant proteins (fava bean, pea, potato), plant fibers (e.g. citrus, psyllium, inulin), sea salt, potato starch, spices (coriander, paprika), dextrose, maltodextrin, flavourings (e.g. yeast extract, black pepper, nutmeg, chili), colouring (iron oxide).), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), pickled cucumber dices (Cherkins (EU), water, vinegar, salt, sugar, preservatives (E211,E202), stabilizer (E509), aromas (MUSTARD SEED), sweetener (saccharin).), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), cornstarch, SOY sauce (Water, SOYBEAN PROTEIN HYDROLYZATE, salt.), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), thyme, bay leaf (Bay leaf), black pepper, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).). Hiilijalanjälki: 0.37 kg CO2e / annos",
     "nutrition": "Energy 438kJ, energy 105kcal, fat 6.0g, of which saturated fat 0.5g, carbohydrate 8.0g, of which sugars 2.5g, protein 3.7g, salt 0.81g, fibre 2.1g, lactose 0g.",
@@ -208,24 +178,13 @@
     }
    },
    {
-    "name": "Pulled Vego Ragù",
-    "ingredients": "Cherry tomato (cherry tomatoes, tomato juice, salt, acidity regulator: citric acid), pulled soya strips (Water, SOY PROTEIN (38 %), rapeseed oil, lemon juice, spices (including paprika, cumin), onion, salt, garlic, apple extract, brown sugar, natural flavors.), water, vegetable mix (CELERIAC, carrot, leek, CELERY, onion), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), tomato puree (tomato (100 %, Portugal)), onion (onion (100%)), fond (\nWater, salt, flavouring, sugar, onion, stabiliser (xanthan gum), spices.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), canola oil (rapeseed oil), soft brown sugar (Sugar and cane sugar syrup), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), balsamic vinegar (wine vinegar (Italy), grape must concentrate, colour (E150d). Contains SULFITES.), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), thyme, flat-leaf parsley (Leaf parsley 100%), black pepper, oregano (Oregano.), basil (Basil.), bay leaf (Bay leaf). Hiilijalanjälki: 0.42 kg CO2e / annos",
-    "nutrition": "Energy 287kJ, energy 69kcal, fat 2.3g, of which saturated fat 0.1g, carbohydrate 5.8g, of which sugars 4.9g, protein 5.5g, salt 0.83g, fibre 1.2g, lactose <0.01g.",
+    "name": "Baguette bar",
+    "ingredients": "",
+    "nutrition": "",
     "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "celery",
-      "soybens",
-      "sulfur dioxide and sulfits"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "0": [],
+     "1": [],
+     "2": []
     },
     "price": {
      "value": {
@@ -236,7 +195,35 @@
       "student_hyy": "3.10",
       "graduate_hyy": "6.35"
      },
-     "name": "Vegaanilounas"
+     "name": "Lounas"
+    }
+   },
+   {
+    "name": "Chicken in pesto sauce",
+    "ingredients": "Water, chicken roast strips (chicken thigh, rapeseed oil. Origin of chicken Finland. 118 g of meat have been used for 100 g of product), MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified maize and tapioca starch, emulsifier(E472e), flavouring, colour(beta-carotene)), zucchini (zucchini), onion (onion (Poland)), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), sundried tomato (Sundried tomato, water, sugar, salt, wine vinegar, acidity regulator: ctric acid, antioxidant: ascorbic acid, preservative: POTASSIUM METABISULFITE.), tomato puree (tomato (100 %, Portugal)), cornstarch, lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), chicken bouillon powder (Dried glucose syrup, salt, flavourings, chicken fat 3.8%, chicken skin and meat powder 1.8%, acid (citric acid, lactic acid), spices (white pepper, turmeric), lovage.), sugar (Sugar), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), turmeric (Turmeric), black pepper. Hiilijalanjälki: 0.54 kg CO2e / annos",
+    "nutrition": "Energy 456kJ, energy 109kcal, fat 7.6g, of which saturated fat 1.4g, carbohydrate 3.2g, of which sugars 1.5g, protein 6.8g, salt 0.55g, fibre 0.5g, lactose <0.01g.",
+    "meta": {
+     "0": [
+      "G",
+      "KELA",
+      "L"
+     ],
+     "1": [
+      "milk",
+      "sulfur dioxide and sulfits"
+     ],
+     "2": []
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Lounas"
     }
    }
   ]
