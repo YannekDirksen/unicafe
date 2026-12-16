@@ -3,6 +3,33 @@
   "title": "Metsätalo",
   "items": [
    {
+    "name": "Salmon with pesto ",
+    "ingredients": "MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), RAINBOW TROUT (RAINBOW TROUT, farmed, Finland), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper. Hiilijalanjälki: 1.02 kg CO2e / annos",
+    "nutrition": "Energy 846kJ, energy 203kcal, fat 18g, of which saturated fat 2.3g, carbohydrate 2.4g, of which sugars 1.1g, protein 8.2g, salt 0.41g, fibre <0.1g, lactose <0.01g.",
+    "meta": {
+     "0": [
+      "G",
+      "L"
+     ],
+     "1": [
+      "fish",
+      "milk"
+     ],
+     "2": []
+    },
+    "price": {
+     "value": {
+      "student": "5.30",
+      "graduate": "8.75",
+      "contract": "8.90",
+      "normal": "11.50",
+      "student_hyy": "5.30",
+      "graduate_hyy": "8.75"
+     },
+     "name": "Päivän erikoinen"
+    }
+   },
+   {
     "name": "Vegetable Lindström patty with browned onion sauce",
     "ingredients": "Vegetable patty (Beetroot 54%, textured pea protein, potato, water, broad bean flour, dietary fibres (psyllium, pea fibre), potato starch, corn flour, rapeseed oil, onion, white pepper,carrot, chives, salt, garlic, black pepper, nutmeg.), water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), onion (onion (90%) (EU), sunflower oil), sugar (sugar (Netherlands)), canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).), black pepper. Hiilijalanjälki: 0.38 kg CO2e / annos",
     "nutrition": "Energy 640kJ, energy 154kcal, fat 9.7g, of which saturated fat 0.8g, carbohydrate 13g, of which sugars 4.3g, protein 2.2g, salt 0.71g, fibre 2.5g, lactose 0g.",
@@ -32,9 +59,9 @@
     }
    },
    {
-    "name": "Tofu ratatouille",
-    "ingredients": "TOFU (organic SOYBEAN (67%), water.), aubergine, zucchini (zucchini), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), red pepper cube (red pepper (100%, Poland)), tomato cubes (Tomato 100%.), water, onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), lemon, canola oil (rapeseed oil), parsley, white balsamic vinegar (white wine vinegar, grape juice concentrate, antioxidant (E228 potassium hydrogen SULPHITE)), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), thyme, black pepper. Hiilijalanjälki: 0.48 kg CO2e / annos",
-    "nutrition": "Energy 325kJ, energy 78kcal, fat 3.7g, of which saturated fat 0.5g, carbohydrate 4.7g, of which sugars 3.9g, protein 5.6g, salt 0.40g, fibre 1.2g, lactose 0g.",
+    "name": " Värikäs kasviskastike",
+    "ingredients": "Vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), water, onion (onion (Poland)), black bean (Organic black turtle bean (60%), water.), sweet and hot bell pepper sauce (Bell pepper (50 %, eu and non-eu), sugar, water, spirit vinegar, modified corn starch, pickled jalapeno (3 %) (jalapeno pepper, water, vinegar, salt, stabilizer E509, garlic), salt, acidity regulator (E260, E270), preservative (E202).), canola oil (rapeseed oil), cornstarch, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), sugar (sugar (Netherlands)), black pepper, vegetable bouillon powder. Hiilijalanjälki: 0.36 kg CO2e / annos",
+    "nutrition": "Energy 625kJ, energy 149kcal, fat 7.7g, of which saturated fat 0.8g, carbohydrate 9.2g, of which sugars 2.5g, protein 9.7g, salt 0.70g, fibre 2.6g, lactose 0g.",
     "meta": {
      "0": [
       "G",
@@ -43,8 +70,7 @@
       "Ilmastovalinta"
      ],
      "1": [
-      "soybens",
-      "sulfur dioxide and sulfits"
+      "oat"
      ],
      "2": [
       "Ilmastovalinta"
@@ -60,38 +86,6 @@
       "graduate_hyy": "6.35"
      },
      "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Salmon lasagne",
-    "ingredients": "Water, RAINBOW TROUT puree (RAINBOWTROUT (Oncorhyncus mykiss). Cultivated in Finland.), lasagna sheets (Italian durum WHEAT semolina 72%, fresh EGG 14,4%, water.), tomato puree (tomato (100 %, Portugal)), onion (onion (Poland)), processed CHEESE (water, CHEESE, BUTTER, melting salts (E452, E339), modified starch, preservative (E200).), leek (leek (100%)), CREME FRAICHE (Pasteurized CREAM (Finland), thickeners (modified starch, E410), starter culture.), MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified corn and tapioca starch, emulsifier (E472e), flavour, colour (beta-carotene).), WHEAT flour (WHEAT, flour improver (ascorbic acid)), CHEESE (CHEESE (pasteurised MILK, salt, starter culture) and anticaking agent (E460).), canola oil (rapeseed oil), FISH stock powder (Dried glucose syrup, salt, flavors (with FISH), FISHPOWDER 8%, palm fat, sugar, onion powder, acids (citric acid, lactic acid), spices (white pepper, turmeric).), dill (dill (origin: India or EU)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), soft brown sugar (Sugar and cane sugar syrup), black pepper. Hiilijalanjälki: 1.04 kg CO2e / annos",
-    "nutrition": "Energy 547kJ, energy 131kcal, fat 7.0g, of which saturated fat 2.4g, carbohydrate 10g, of which sugars 2.8g, protein 6.5g, salt 0.60g, fibre 1.1g, lactose <0.01g.",
-    "meta": {
-     "0": [
-      "KELA",
-      "L"
-     ],
-     "1": [
-      "cereals containing gluten",
-      "eggs",
-      "fish",
-      "milk",
-      "mustard",
-      "sulfur dioxide and sulfits",
-      "wheat"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Lounas"
     }
    },
    {
@@ -149,58 +143,21 @@
     }
    },
    {
-    "name": "Veganballs with seeds,  seesam dip",
-    "ingredients": "Vegetable ball (Rehydrated pea protein (EU) 41 %, rapeseed oil, water, onion, gluten-free breadcrumbs (rice flour, chickpea flour, corn starch, dextrose), seeds (EU and non-EU) 6 % (sunflower seeds, pumpkin seeds), gluten free OAT, spices (e.g. paprika, cumin, chili powder), sugar, thickening agents (E461, E407a), fiber (citrus), lemon juice concentrate, iodised salt, flavour.), undefined [SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), garlic (garlic), mayonnaise (rapeseed oil (Sweden), water, sugar, lemon juice concentrate, modified potato starch, vinegar, salt, MUSTARD aroma, preservative (E202), stabilizer (E415), colour (E160a)), SESAME SEED (White SESAME seed), canola oil (rapeseed oil), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.34 kg CO2e / annos",
-    "nutrition": "Energy 1029kJ, energy 246kcal, fat 15g, of which saturated fat 1.2g, carbohydrate 16g, of which sugars 2.4g, protein 11g, salt 0.83g, fibre 4.0g, lactose 0g.",
+    "name": "Veganballs with seeds, dip with soyjogurth and garlic",
+    "ingredients": "Vegetable ball (Rehydrated pea protein (EU) 41 %, rapeseed oil, water, onion, gluten-free breadcrumbs (rice flour, chickpea flour, corn starch, dextrose), seeds (EU and non-EU) 6 % (sunflower seeds, pumpkin seeds), gluten free OAT, spices (e.g. paprika, cumin, chili powder), sugar, thickening agents (E461, E407a), fiber (citrus), lemon juice concentrate, iodised salt, flavour.), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.51 kg CO2e / annos",
+    "nutrition": "Energy 881kJ, energy 210kcal, fat 13g, of which saturated fat 1.0g, carbohydrate 13g, of which sugars 2.4g, protein 10g, salt 0.81g, fibre 3.6g, lactose 0g.",
     "meta": {
      "0": [
       "G",
       "KELA",
-      "Veg",
-      "Ilmastovalinta"
+      "Veg"
      ],
      "1": [
-      "mustard",
-      "oat",
-      "sesame seeds",
-      "soybens"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Vegan Storganoff",
-    "ingredients": "Water, butter beans (rehydrated dried lima beans (EU and non-EU), water, antioxidant (E223 SODIUM DISULFITE)), vegetarian sausage (Water, fermented fava bean 10% (Finland), rapeseed oil, plant proteins (fava bean, pea, potato), plant fibers (e.g. citrus, psyllium, inulin), sea salt, potato starch, spices (coriander, paprika), dextrose, maltodextrin, flavourings (e.g. yeast extract, black pepper, nutmeg, chili), colouring (iron oxide).), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), pickled cucumber dices (Cherkins (EU), water, vinegar, salt, sugar, preservatives (E211,E202), stabilizer (E509), aromas (MUSTARD SEED), sweetener (saccharin).), onion (onion (Poland)), tomato puree (tomato (100 %, Portugal)), canola oil (rapeseed oil), cornstarch, SOY sauce (Water, SOYBEAN PROTEIN HYDROLYZATE, salt.), sugar (sugar (Netherlands)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), thyme, bay leaf (Bay leaf), black pepper, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).). Hiilijalanjälki: 0.37 kg CO2e / annos",
-    "nutrition": "Energy 438kJ, energy 105kcal, fat 6.0g, of which saturated fat 0.5g, carbohydrate 8.0g, of which sugars 2.5g, protein 3.7g, salt 0.81g, fibre 2.1g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "mustard",
       "oat",
       "soybens",
       "sulfur dioxide and sulfits"
      ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
      "value": {
@@ -226,6 +183,37 @@
       "Ilmastovalinta"
      ],
      "1": [],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
+    }
+   },
+   {
+    "name": "Vegan rice porridge",
+    "ingredients": "Water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), rice (Rice), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), pomegranate, undefined [ALMOND (ALMOND (Spain). May contain traces of other nuts, peanuts and sesame seeds.)], undefined [sugar (sugar (Netherlands)), cinnamon (Cinnamon ground)], margarine (Vegetable oils and fats (rapeseed, coconut, shea), gluten free OAT drink (water, OAT, sunflower oil), salt (1,4 %), emulsifier (sunflower lecithin), natural flavours, A and D2 vitamins, colour (beta-caroten).). Hiilijalanjälki: 0.34 kg CO2e / annos",
+    "nutrition": "Energy 336kJ, energy 80kcal, fat 3.1g, of which saturated fat 0.3g, carbohydrate 12g, of which sugars 0.9g, protein 1.1g, salt 0.55g, fibre 0.2g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "almond",
+      "oat",
+      "tree nuts"
+     ],
      "2": [
       "Ilmastovalinta"
      ]
