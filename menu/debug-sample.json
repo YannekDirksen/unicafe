@@ -114,35 +114,6 @@
   "title": "Kaivopiha",
   "items": [
    {
-    "name": "Teriyaki pulled oat bowl",
-    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], iceberg salad (Iceberg lettuce), pulled OATS (water, OAT 20 % (gluten free whole grain OAT flour, gluten free OAT bran), pea protein, faba bean protein, rapeseed oil.), SOYA BEAN (SOY BEANS), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), orange wedges (Orange), hummus (Chickpea (Canada), water, SESAME SEED PASTE, rapeseed oil, green chili pepper, spinach, lemon juice, garlic, spices (i.a. black pepper), seasalt, sugar, preservative (citric acid, potassium sorbate)), spice sauce (SOYA SAUCE (Water, hydrolyzed SOY BEAN protein, salt), sugar, white wine vinegar, spices, thickener (E1414, E415), preservatives (E211).), undefined [SOY mince (SOYbean, colour: E150d), rapeseed oil (rapeseed oil (seed: eu)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.57 kg CO2e / annos",
-    "nutrition": "Energy 520kJ, energy 124kcal, fat 3.5g, of which saturated fat 0.4g, carbohydrate 13g, of which sugars 4.7g, protein 8.1g, salt 0.34g, fibre 3.0g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg"
-     ],
-     "1": [
-      "oat",
-      "sesame seeds",
-      "soybens"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
     "name": "Veganballs with seeds, dip with soyjogurth and garlic",
     "ingredients": "Vegetable ball (Rehydrated pea protein (EU) 41 %, rapeseed oil, water, onion, gluten-free breadcrumbs (rice flour, chickpea flour, corn starch, dextrose), seeds (EU and non-EU) 6 % (sunflower seeds, pumpkin seeds), gluten free OAT, spices (e.g. paprika, cumin, chili powder), sugar, thickening agents (E461, E407a), fiber (citrus), lemon juice concentrate, iodised salt, flavour.), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.51 kg CO2e / annos",
     "nutrition": "Energy 881kJ, energy 210kcal, fat 13g, of which saturated fat 1.0g, carbohydrate 13g, of which sugars 2.4g, protein 10g, salt 0.81g, fibre 3.6g, lactose 0g.",
@@ -172,20 +143,42 @@
     }
    },
    {
-    "name": "Potato hash Peas of Heaven",
-    "ingredients": "Pan potato (Potato (Finland), vegetable oil (rapeseed, rape)), vegetarian sausage (Water, rapeseed oil, pea protein (10,6%), starch pea- and potato starch), thickener (methylcellulose, processed euchema seaweed, konjac gum), black pepper, chili, garlic, paprika, white pepper, cayenne pepper, oregano, cumin, allspice, citrus fiber, salt, acidity regulator (tartaric acid), dextrose, aroma, stabilizer (E450), sugar.), onion (onion (Poland)), broad bean (Fermented broad bean, water, sea salt, E-150c), canola oil (rapeseed oil), zucchini pickles (Zucchini 68%, water, sugar, vinegar, modified potato starch, iodized salt, preservative (potassium sorbate), spices (turmeric, black pepper, cumin, dill), dill flavoring.), paprika powder (Paprika), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.46 kg CO2e / annos",
-    "nutrition": "Energy 701kJ, energy 168kcal, fat 8.4g, of which saturated fat 0.7g, carbohydrate 20g, of which sugars 1.3g, protein 2.8g, salt 0.42g, fibre 3.4g, lactose <0.01g.",
+    "name": "Baguette bar",
+    "ingredients": "",
+    "nutrition": "",
+    "meta": {
+     "0": [],
+     "1": [],
+     "2": []
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Lounas"
+    }
+   },
+   {
+    "name": "Oven baked sausage och mustard sauce",
+    "ingredients": "Sausage (water, chicken, mechanically separated poultry meat (Finland), turkey, potato starch, poultry fat, salt (salt, iodine), potato fibre, potassium chloride, stabilizer E 450, dextrose, antioxidant E 301, flavour (incl. nutmeg, paprika), preservative sodium nitrite, smoked vinegar. Origin of chicken and turkey Finland), undefined [water, margarine (Vegetable fat (palm oil, coconut fat), rapeseed oil, water, salt, emulsifiers (E471 plant based, E472c, E322 sunflower lecithin), acidity regulators (E330, E500), flavouring, vitamin A, vitamin D2, colour (E160a).), onion (onion (Poland)), MUSTARD (water, MUSTARD SEED (EU and non-EU), spirit vinegar, salt, antioxidant (potassium disulfite), acidity regulator (E330)), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).), black pepper], CHEESE (CHEESE (pasteurised MILK, salt, starter culture) and anticaking agent (E460).), MUSTARD (water, MUSTARD SEEDS (EU and non-EU), spirit vinegar, salt, antioxidant (E224 potassium diSUFLITE), acidity regulator (E330)). Hiilijalanjälki: 0.92 kg CO2e / annos",
+    "nutrition": "Energy 674kJ, energy 162kcal, fat 12g, of which saturated fat 4.3g, carbohydrate 4.9g, of which sugars <0.5g, protein 8.4g, salt 1.6g, fibre 0.6g, lactose <0.01g.",
     "meta": {
      "0": [
       "G",
       "KELA",
-      "Veg",
-      "Ilmastovalinta"
+      "L"
      ],
-     "1": [],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "1": [
+      "milk",
+      "mustard",
+      "sulfur dioxide and sulfits"
+     ],
+     "2": []
     },
     "price": {
      "value": {
@@ -196,38 +189,27 @@
       "student_hyy": "3.10",
       "graduate_hyy": "6.35"
      },
-     "name": "Vegaanilounas"
+     "name": "Lounas"
     }
    },
    {
-    "name": "Vegan rice porridge",
-    "ingredients": "Water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), rice (Rice), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), pomegranate, undefined [ALMOND (ALMOND (Spain). May contain traces of other nuts, peanuts and sesame seeds.)], undefined [sugar (sugar (Netherlands)), cinnamon (Cinnamon ground)], margarine (Vegetable oils and fats (rapeseed, coconut, shea), gluten free OAT drink (water, OAT, sunflower oil), salt (1,4 %), emulsifier (sunflower lecithin), natural flavours, A and D2 vitamins, colour (beta-caroten).). Hiilijalanjälki: 0.34 kg CO2e / annos",
-    "nutrition": "Energy 336kJ, energy 80kcal, fat 3.1g, of which saturated fat 0.3g, carbohydrate 12g, of which sugars 0.9g, protein 1.1g, salt 0.55g, fibre 0.2g, lactose 0g.",
+    "name": "Gluten-free oats",
+    "ingredients": "Water, OAT (Gluten free OATS, heat treated)",
+    "nutrition": "Energy 522kJ, energy 125kcal, fat 2.4g, of which saturated fat 0.5g, carbohydrate 19g, of which sugars <0.5g, protein 4.8g, salt <0.01g, fibre 3.2g, lactose 0g.",
     "meta": {
      "0": [
       "G",
-      "Veg",
-      "Ilmastovalinta"
+      "KELA",
+      "Veg"
      ],
      "1": [
-      "almond",
-      "oat",
-      "tree nuts"
+      "oat"
      ],
-     "2": [
-      "Ilmastovalinta"
-     ]
+     "2": []
     },
     "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
+     "value": [],
+     "name": "Lisäke"
     }
    }
   ]
