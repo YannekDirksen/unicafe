@@ -144,9 +144,9 @@
     }
    },
    {
-    "name": "Vegetable jalapeno nuggets and roasted sesame sauce",
-    "ingredients": "Vegetable nugget (Rehydrated SOY protein (Serbia) 38%, red pepper, rapeseed oil, water, gluten free breadcrumbs (rice flour, chickpea flour, corn starch, salt, dextrose), jalapeno pickle (Mexico) 4,3 % (jalapeno 59 %, water, vinegar, salt, spices), coconut oil, modified starch, starch (pea, corn), fiber (pea), thickeners (E461, E407a), salt, sugar, spices (garlic, nutmeg, white pepper, black pepper, lovage), flavour), undefined [SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), mayonnaise (rapeseed oil (Sweden), water, sugar, lemon juice concentrate, modified potato starch, vinegar, salt, MUSTARD aroma, preservative (E202), stabilizer (E415), colour (E160a)), SESAME SEED (White SESAME seed), garlic (garlic), canola oil (rapeseed oil), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), sugar (sugar (Netherlands))]. Hiilijalanjälki: 0.44 kg CO2e / annos",
-    "nutrition": "Energy 913kJ, energy 218kcal, fat 14g, of which saturated fat 3.1g, carbohydrate 11g, of which sugars 1.8g, protein 7.8g, salt 0.87g, fibre 5.1g, lactose 0g.",
+    "name": "Vegetable-jalopeno nuggets with garlic dip",
+    "ingredients": "Vegetable nugget (Rehydrated SOY protein (Serbia) 38%, red pepper, rapeseed oil, water, gluten free breadcrumbs (rice flour, chickpea flour, corn starch, salt, dextrose), jalapeno pickle (Mexico) 4,3 % (jalapeno 59 %, water, vinegar, salt, spices), coconut oil, modified starch, starch (pea, corn), fiber (pea), thickeners (E461, E407a), salt, sugar, spices (garlic, nutmeg, white pepper, black pepper, lovage), flavour), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (Sodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.). Hiilijalanjälki: 0.22 kg CO2e / annos",
+    "nutrition": "Energy 815kJ, energy 195kcal, fat 12g, of which saturated fat 3.0g, carbohydrate 11g, of which sugars 1.7g, protein 7.8g, salt 0.80g, fibre 5.1g, lactose 0g.",
     "meta": {
      "0": [
       "G",
@@ -154,9 +154,8 @@
       "Ilmastovalinta"
      ],
      "1": [
-      "mustard",
-      "sesame seeds",
-      "soybens"
+      "soybens",
+      "sulfur dioxide and sulfits"
      ],
      "2": [
       "Ilmastovalinta"
