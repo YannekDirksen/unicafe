@@ -47,20 +47,17 @@
     }
    },
    {
-    "name": "Korean gochujang pasta bake",
-    "ingredients": "Water, vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), fusilli (Durum WHEAT flour, water. May contain traces of oat, rye.), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), vegetable mix (tomato (30%), zucchini (30%), onion (14%), yellow pepper (10%), red pepper (8%), green pepper (8%)), tomato puree (tomato (100 %, Portugal)), kimchi (Chinese cabbage 57,6%, water, carrot, white radish, sugar, salt, Gochugaru chili, garlic, onion, dried chives, paprika extract, groud ginger. Hot. Pasteurized.), chili paste (Fermented rice paste (rice, water, salt, koji (aspergillus oryzae)), fermented rice syrup (water, rice, alcohol, koji (aspergillus oryzae), salt), water, red pepper powder (10%), salt, alcohol, yeast extract, SOYBEAN ESSENCE, rice powder, onion powder, carrot powderm garlic concentrate.), onion (onion (100%)), plantbased cream cheese (water, coconut oil (29%), starch, bamboo fiber, modified starch, lentil protein, sea salt, dextrose, thickener: locust bean gum, acidity regulator: lactic acid, flavorings, color: beta-carotene, olive extract, vitamin B12.), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), sugar (Sugar), chicken seasoning (Glucose, paprika, chilli, onion, coriander, maltodecstrin (corn), acidity regulator (citric acid), black pepper, garlic, cumin.), cornstarch, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), curry madras (Coriander (34%), turmeric (31%), fenugreek, cayenne pepper, cumin, fennel, black pepper.), canola oil (rapeseed oil). Hiilijalanjälki: 0.46 kg CO2e / annos",
-    "nutrition": "Energy 559kJ, energy 134kcal, fat 4.9g, of which saturated fat 0.8g, carbohydrate 15g, of which sugars 3.4g, protein 6.0g, salt 0.74g, fibre 1.6g, lactose 0g.",
+    "name": "Beetroot balls & mushroom sauce",
+    "ingredients": "Beetroot ball (Beetroot 47 % (Finland), pre-fried onion (rapeseed oil, sunflower oil), potato granule, rapeseed oil, pea protein, pumpkin seed, water, coconut oil, roasted flax seed, modified potato starch, corn starch, sugar, thickeners (E461, E407a, E415), salt, lemon juice concentrate, black pepper.), champignon (champion), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), water, onion (onion (Poland)), cornstarch, canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), thyme, black pepper. Hiilijalanjälki: 0.25 kg CO2e / annos",
+    "nutrition": "Energy 677kJ, energy 164kcal, fat 11g, of which saturated fat 2.1g, carbohydrate 9.0g, of which sugars 3.6g, protein 5.1g, salt 0.79g, fibre 2.0g, lactose 0g.",
     "meta": {
      "0": [
-      "KELA",
+      "G",
       "Veg",
       "Ilmastovalinta"
      ],
      "1": [
-      "cereals containing gluten",
-      "oat",
-      "soybens",
-      "wheat"
+      "oat"
      ],
      "2": [
       "Ilmastovalinta"
@@ -79,17 +76,20 @@
     }
    },
    {
-    "name": "Vegan balls, onionsauce",
-    "ingredients": "Pea protein balls (Water, pea protein, rapeseed oil, rapeseed flour, binders (bamboo fiber, methylcellulose, carrageenan), onion, gluten-free breadcrumbs, potatoes, salt, caramelized sugar, flavorings and spices (lovage, black pepper, white pepper, allspice). Partially defatted rapeseed flour may cause allergic reactions in consumers who are allergic to mustard and mustard products.), water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), onion (onion (90%) (EU), sunflower oil), sugar (sugar (Netherlands)), canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, black pepper, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).). Hiilijalanjälki: 0.35 kg CO2e / annos",
-    "nutrition": "Energy 580kJ, energy 138kcal, fat 10g, of which saturated fat 0.8g, carbohydrate 5.4g, of which sugars 2.1g, protein 5.1g, salt 0.72g, fibre 0.8g, lactose 0g.",
+    "name": "Korean gochujang pasta bake",
+    "ingredients": "Water, vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), fusilli (Durum WHEAT flour, water. May contain traces of oat, rye.), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), vegetable mix (tomato (30%), zucchini (30%), onion (14%), yellow pepper (10%), red pepper (8%), green pepper (8%)), tomato puree (tomato (100 %, Portugal)), kimchi (Chinese cabbage 57,6%, water, carrot, white radish, sugar, salt, Gochugaru chili, garlic, onion, dried chives, paprika extract, groud ginger. Hot. Pasteurized.), chili paste (Fermented rice paste (rice, water, salt, koji (aspergillus oryzae)), fermented rice syrup (water, rice, alcohol, koji (aspergillus oryzae), salt), water, red pepper powder (10%), salt, alcohol, yeast extract, SOYBEAN ESSENCE, rice powder, onion powder, carrot powderm garlic concentrate.), onion (onion (100%)), plantbased cream cheese (water, coconut oil (29%), starch, bamboo fiber, modified starch, lentil protein, sea salt, dextrose, thickener: locust bean gum, acidity regulator: lactic acid, flavorings, color: beta-carotene, olive extract, vitamin B12.), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), sugar (Sugar), chicken seasoning (Glucose, paprika, chilli, onion, coriander, maltodecstrin (corn), acidity regulator (citric acid), black pepper, garlic, cumin.), cornstarch, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), curry madras (Coriander (34%), turmeric (31%), fenugreek, cayenne pepper, cumin, fennel, black pepper.), canola oil (rapeseed oil). Hiilijalanjälki: 0.46 kg CO2e / annos",
+    "nutrition": "Energy 559kJ, energy 134kcal, fat 4.9g, of which saturated fat 0.8g, carbohydrate 15g, of which sugars 3.4g, protein 6.0g, salt 0.74g, fibre 1.6g, lactose 0g.",
     "meta": {
      "0": [
-      "G",
+      "KELA",
       "Veg",
       "Ilmastovalinta"
      ],
      "1": [
-      "oat"
+      "cereals containing gluten",
+      "oat",
+      "soybens",
+      "wheat"
      ],
      "2": [
       "Ilmastovalinta"
