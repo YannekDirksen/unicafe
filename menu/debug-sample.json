@@ -80,17 +80,18 @@
     }
    },
    {
-    "name": "Vegan balls, onionsauce",
-    "ingredients": "Pea protein balls (Water, pea protein, rapeseed oil, rapeseed flour, binders (bamboo fiber, methylcellulose, carrageenan), onion, gluten-free breadcrumbs, potatoes, salt, caramelized sugar, flavorings and spices (lovage, black pepper, white pepper, allspice). Partially defatted rapeseed flour may cause allergic reactions in consumers who are allergic to mustard and mustard products.), water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), onion (onion (90%) (EU), sunflower oil), sugar (sugar (Netherlands)), canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, black pepper, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).). Hiilijalanjälki: 0.35 kg CO2e / annos",
-    "nutrition": "Energy 580kJ, energy 138kcal, fat 10g, of which saturated fat 0.8g, carbohydrate 5.4g, of which sugars 2.1g, protein 5.1g, salt 0.72g, fibre 0.8g, lactose 0g.",
+    "name": "Carrot-Falafel Patty, Dip",
+    "ingredients": "Vegetable patty (Chickpeas 56%, carrot 34 %, rice flour, onion, spices (coriander, cumin, fennel, lemon peel), salt, raising agent (E500ii), rapeseed oil.), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), spinach, lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper. Hiilijalanjälki: 0.22 kg CO2e / annos",
+    "nutrition": "Energy 556kJ, energy 133kcal, fat 2.7g, of which saturated fat 0.1g, carbohydrate 19g, of which sugars 2.6g, protein 6.8g, salt 0.94g, fibre 4.1g, lactose 0g.",
     "meta": {
      "0": [
-      "G",
+      "KELA",
       "Veg",
       "Ilmastovalinta"
      ],
      "1": [
-      "oat"
+      "soybens",
+      "sulfur dioxide and sulfits"
      ],
      "2": [
       "Ilmastovalinta"
