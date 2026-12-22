@@ -17,6 +17,69 @@
     }
    },
    {
+    "name": "Asian tofu bowl",
+    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], tofu dices (Tofu* (SOYbeans* and water), gluten free SOY sauce* (SOYbeans*, WHEAT* and salt), water, flavor extract mixture (garlic*, lemon*, coriander*, ginger* and chili*), rapeseed oil*, paprika powder* and turmeric powder*. *organic ingredient), iceberg salad (Iceberg lettuce), SOYA BEAN (SOY BEANS), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), orange wedges (Orange), hummus (Chickpea (Canada), water, SESAME SEED PASTE, rapeseed oil, green chili pepper, spinach, lemon juice, garlic, spices (i.a. black pepper), seasalt, sugar, preservative (citric acid, potassium sorbate)), undefined [SOY mince (SOYbean, colour: E150d), rapeseed oil (rapeseed oil (seed: eu)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.48 kg CO2e / annos",
+    "nutrition": "Energy 516kJ, energy 123kcal, fat 5.0g, of which saturated fat 0.6g, carbohydrate 9.9g, of which sugars 3.1g, protein 8.0g, salt 0.27g, fibre 2.2g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
+      "KELA",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "oat",
+      "sesame seeds",
+      "soybens",
+      "wheat"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
+    }
+   },
+   {
+    "name": "Curry sauce with tender vegan strips & blackcurrant jam",
+    "ingredients": "Water, vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), sweet corn kernels (corn grain (Hungary)), blackcurrant jam (Black currant (EU), water, sugar, thickener (pectin), preservative (potassium sorbate), acidity regulator (citric acid). 100 g of product contains 38 g of blackcurrant.), onion (onion (100%)), margarine (Vegetable oils and fats (coconut, rapeseed, shea), gluten free OAT drink 17 % (water, OAT, sunflower oil), salt (1,2 %), emulsifier (sunflower lecithin), natural flavours, A and D2 vitamins, colour (beta-caroten).), cornstarch, lemon juice, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), curry madras (Coriander (34%), turmeric (31%), fenugreek, cayenne pepper, cumin, fennel, black pepper.), soft brown sugar (Sugar and cane sugar syrup), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)). Hiilijalanjälki: 0.39 kg CO2e / annos",
+    "nutrition": "Energy 545kJ, energy 130kcal, fat 7.6g, of which saturated fat 1.2g, carbohydrate 9.0g, of which sugars 4.1g, protein 5.8g, salt 0.52g, fibre 1.4g, lactose 0g.",
+    "meta": {
+     "0": [
+      "G",
+      "KELA",
+      "Veg",
+      "Ilmastovalinta"
+     ],
+     "1": [
+      "oat"
+     ],
+     "2": [
+      "Ilmastovalinta"
+     ]
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
+    }
+   },
+   {
     "name": "Vegan balls, onionsauce",
     "ingredients": "Pea protein balls (Water, pea protein, rapeseed oil, rapeseed flour, binders (bamboo fiber, methylcellulose, carrageenan), onion, gluten-free breadcrumbs, potatoes, salt, caramelized sugar, flavorings and spices (lovage, black pepper, white pepper, allspice). Partially defatted rapeseed flour may cause allergic reactions in consumers who are allergic to mustard and mustard products.), water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), onion (onion (90%) (EU), sunflower oil), sugar (sugar (Netherlands)), canola oil (rapeseed oil), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), cornstarch, black pepper, browning sauce (Colour (caramel E150c), water, salt, preservative (potassium sorbate).). Hiilijalanjälki: 0.35 kg CO2e / annos",
     "nutrition": "Energy 580kJ, energy 138kcal, fat 10g, of which saturated fat 0.8g, carbohydrate 5.4g, of which sugars 2.1g, protein 5.1g, salt 0.72g, fibre 0.8g, lactose 0g.",
@@ -43,66 +106,6 @@
       "graduate_hyy": "6.35"
      },
      "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Baguette/Panini meal",
-    "ingredients": "",
-    "nutrition": "",
-    "meta": {
-     "0": [],
-     "1": [],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Lounas"
-    }
-   },
-   {
-    "name": "Oat groats, gluten-free",
-    "ingredients": "Water, OAT (Gluten free OATS, heat treated)",
-    "nutrition": "Energy 522kJ, energy 125kcal, fat 2.4g, of which saturated fat 0.5g, carbohydrate 19g, of which sugars <0.5g, protein 4.8g, salt <0.01g, fibre 3.2g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg"
-     ],
-     "1": [
-      "oat"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": [],
-     "name": "Lisäke"
-    }
-   }
-  ]
- },
- {
-  "title": "Portaali",
-  "items": [
-   {
-    "name": "Merry Christmas and a happy New Year!",
-    "ingredients": "",
-    "nutrition": "",
-    "meta": {
-     "0": [],
-     "1": [],
-     "2": []
-    },
-    "price": {
-     "value": [],
-     "name": "Tiedote"
     }
    }
   ]
