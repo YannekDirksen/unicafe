@@ -3,7 +3,7 @@
   "title": "Kaivopiha",
   "items": [
    {
-    "name": "Restaurant is open 11.00-17.00",
+    "name": "Restaurant is open 11.00-15.00",
     "ingredients": "",
     "nutrition": "",
     "meta": {
@@ -17,9 +17,39 @@
     }
    },
    {
-    "name": "Asian tofu bowl",
-    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], tofu dices (Tofu* (SOYbeans* and water), gluten free SOY sauce* (SOYbeans*, WHEAT* and salt), water, flavor extract mixture (garlic*, lemon*, coriander*, ginger* and chili*), rapeseed oil*, paprika powder* and turmeric powder*. *organic ingredient), iceberg salad (Iceberg lettuce), SOYA BEAN (SOY BEANS), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), orange wedges (Orange), hummus (Chickpea (Canada), water, SESAME SEED PASTE, rapeseed oil, green chili pepper, spinach, lemon juice, garlic, spices (i.a. black pepper), seasalt, sugar, preservative (citric acid, potassium sorbate)), undefined [SOY mince (SOYbean, colour: E150d), rapeseed oil (rapeseed oil (seed: eu)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.48 kg CO2e / annos",
-    "nutrition": "Energy 516kJ, energy 123kcal, fat 5.0g, of which saturated fat 0.6g, carbohydrate 9.9g, of which sugars 3.1g, protein 8.0g, salt 0.27g, fibre 2.2g, lactose 0g.",
+    "name": "Seitan & Hoi sin bowl",
+    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], iceberg salad (Iceberg lettuce), seitan slices (WHEAT GLUTEN water, onion, potato, corn flour, rapeseed oil, paprika, mushroom, soy sauce (water, SOY PROTEIN hydrolyzate, salt), iodised salt, tomato puree, carrot, garlic, chili, cumin, oregano.), SOYA BEAN (SOY BEANS), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), orange wedges (Orange), hummus (Chickpea (Canada), water, SESAME SEED PASTE, rapeseed oil, green chili pepper, spinach, lemon juice, garlic, spices (i.a. black pepper), seasalt, sugar, preservative (citric acid, potassium sorbate)), hoisin sauce (water, SOYBEAN PASTE (water, SOYBEAN, WHEAT FLOUR, salt), sugar, SOY SAUCE (water, SOYBEAN, WHEAT FLOUR, salt), ginger, rice wine, salt, SESAME OIL, onion, syrup, corn starch, chili, garlic, vinegar, garlic aroma, preservatives (E202)), undefined [SOY mince (SOYbean, colour: E150d), rapeseed oil (rapeseed oil (seed: eu)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.60 kg CO2e / annos",
+    "nutrition": "Energy 481kJ, energy 115kcal, fat 4.0g, of which saturated fat 0.4g, carbohydrate 12g, of which sugars 3.8g, protein 8.2g, salt 0.64g, fibre 2.3g, lactose 0g.",
+    "meta": {
+     "0": [
+      "KELA",
+      "Veg"
+     ],
+     "1": [
+      "cereals containing gluten",
+      "oat",
+      "sesame seeds",
+      "soybens",
+      "wheat"
+     ],
+     "2": []
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Vegaanilounas"
+    }
+   },
+   {
+    "name": "Vegetable hash & pickled lingonberries",
+    "ingredients": "OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), pulled soya strips (Water, SOY PROTEIN (38 %), rapeseed oil, lemon juice, spices (including paprika, cumin), onion, salt, garlic, apple extract, brown sugar, natural flavors.), water, onion (onion (Poland)), carrot (Carrot (10x10x50 mm), yellow carrot (7x6x65 mm)), undefined [lingonberry (Lingonberry.), vinegar (Distilled vinegar. Acetic acid content 10%.), water, sugar (sugar (Netherlands))], SOY sauce (Water, soybean* (33 %), seasalt, koji (Aspergillus oryzae). * = Organic.), applesauce (Organic Apple.), canola oil (rapeseed oil), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), soft brown sugar (Sugar and cane sugar syrup), juniper berry, bay leaf (Bay leaf). Hiilijalanjälki: 0.20 kg CO2e / annos",
+    "nutrition": "Energy 488kJ, energy 117kcal, fat 7.0g, of which saturated fat 0.5g, carbohydrate 7.9g, of which sugars 5.4g, protein 5.1g, salt 0.73g, fibre 0.7g, lactose 0g.",
     "meta": {
      "0": [
       "G",
@@ -29,9 +59,7 @@
      ],
      "1": [
       "oat",
-      "sesame seeds",
-      "soybens",
-      "wheat"
+      "soybens"
      ],
      "2": [
       "Ilmastovalinta"
@@ -50,7 +78,7 @@
     }
    },
    {
-    "name": "Curry sauce with tender vegan strips & blackcurrant jam",
+    "name": "Curry sauce with tender vegan strips ",
     "ingredients": "Water, vegetable protein (Plant-based protein strips (pea protein, water, gluten-free whole grain OAT flour, gluten-free OAT groats), marinade (water, rapeseed oil, natural flavourings, sugar, herbs extract). Contains 23 % pea protein and 12 % OAT. May contain traces of soy.), OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), sweet corn kernels (corn grain (Hungary)), blackcurrant jam (Black currant (EU), water, sugar, thickener (pectin), preservative (potassium sorbate), acidity regulator (citric acid). 100 g of product contains 38 g of blackcurrant.), onion (onion (100%)), margarine (Vegetable oils and fats (coconut, rapeseed, shea), gluten free OAT drink 17 % (water, OAT, sunflower oil), salt (1,2 %), emulsifier (sunflower lecithin), natural flavours, A and D2 vitamins, colour (beta-caroten).), cornstarch, lemon juice, vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), curry madras (Coriander (34%), turmeric (31%), fenugreek, cayenne pepper, cumin, fennel, black pepper.), soft brown sugar (Sugar and cane sugar syrup), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)). Hiilijalanjälki: 0.39 kg CO2e / annos",
     "nutrition": "Energy 545kJ, energy 130kcal, fat 7.6g, of which saturated fat 1.2g, carbohydrate 9.0g, of which sugars 4.1g, protein 5.8g, salt 0.52g, fibre 1.4g, lactose 0g.",
     "meta": {
@@ -62,36 +90,6 @@
      ],
      "1": [
       "oat"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Carrot-Falafel Patty, Dip",
-    "ingredients": "Vegetable patty (Chickpeas 56%, carrot 34 %, rice flour, onion, spices (coriander, cumin, fennel, lemon peel), salt, raising agent (E500ii), rapeseed oil.), SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), spinach, lemon juice (lemon juice from concentrate (Italy), preservative (E224 POTASSIUM METABISULPHITE)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper. Hiilijalanjälki: 0.22 kg CO2e / annos",
-    "nutrition": "Energy 556kJ, energy 133kcal, fat 2.7g, of which saturated fat 0.1g, carbohydrate 19g, of which sugars 2.6g, protein 6.8g, salt 0.94g, fibre 4.1g, lactose 0g.",
-    "meta": {
-     "0": [
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "soybens",
-      "sulfur dioxide and sulfits"
      ],
      "2": [
       "Ilmastovalinta"
