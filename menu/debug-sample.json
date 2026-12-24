@@ -3,7 +3,7 @@
   "title": "Kaivopiha",
   "items": [
    {
-    "name": "Restaurant is open 11.00-15.00",
+    "name": "Restaurant closed ",
     "ingredients": "",
     "nutrition": "",
     "meta": {
@@ -14,97 +14,6 @@
     "price": {
      "value": [],
      "name": "Tiedote"
-    }
-   },
-   {
-    "name": "Seitan-Chili-inkivääri bowl",
-    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], iceberg salad (Iceberg lettuce), seitan slices (WHEAT GLUTEN water, onion, potato, corn flour, rapeseed oil, paprika, mushroom, soy sauce (water, SOY PROTEIN hydrolyzate, salt), iodised salt, tomato puree, carrot, garlic, chili, cumin, oregano.), SOYA BEAN (SOY BEANS), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), orange wedges (Orange), hummus (Chickpea (Canada), water, SESAME SEED PASTE, rapeseed oil, green chili pepper, spinach, lemon juice, garlic, spices (i.a. black pepper), seasalt, sugar, preservative (citric acid, potassium sorbate)), vinaigrette (rapeseed oil (EU), white wine vinegar, water, sugar, SOY product (water, SOY PROTEIN hydrolysate, salt, glucose-fructose syrup, preservatives E211 and E202), ginger product (5%)(ginger, vinegar, SOYBEAN oil, sugar, salt, acidity regulators E330 and E300), chili product (5%)(red chilli, salt, preservatives E260 and E202, antioxidant E300), preservatives (E202, E211), thickeners (E415), sesame flavouring), undefined [SOY mince (SOYbean, colour: E150d), rapeseed oil (rapeseed oil (seed: eu)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.58 kg CO2e / annos",
-    "nutrition": "Energy 554kJ, energy 133kcal, fat 6.1g, of which saturated fat 0.6g, carbohydrate 12g, of which sugars 3.6g, protein 8.2g, salt 0.49g, fibre 2.3g, lactose 0g.",
-    "meta": {
-     "0": [
-      "KELA",
-      "Veg"
-     ],
-     "1": [
-      "cereals containing gluten",
-      "oat",
-      "sesame seeds",
-      "soybens",
-      "wheat"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Vegetable hash & pickled lingonberries",
-    "ingredients": "OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), pulled soya strips (Water, SOY PROTEIN (38 %), rapeseed oil, lemon juice, spices (including paprika, cumin), onion, salt, garlic, apple extract, brown sugar, natural flavors.), water, onion (onion (Poland)), carrot (Carrot (10x10x50 mm), yellow carrot (7x6x65 mm)), undefined [lingonberry (Lingonberry.), vinegar (Distilled vinegar. Acetic acid content 10%.), water, sugar (sugar (Netherlands))], SOY sauce (Water, soybean* (33 %), seasalt, koji (Aspergillus oryzae). * = Organic.), applesauce (Organic Apple.), canola oil (rapeseed oil), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), soft brown sugar (Sugar and cane sugar syrup), juniper berry, bay leaf (Bay leaf). Hiilijalanjälki: 0.20 kg CO2e / annos",
-    "nutrition": "Energy 488kJ, energy 117kcal, fat 7.0g, of which saturated fat 0.5g, carbohydrate 7.9g, of which sugars 5.4g, protein 5.1g, salt 0.73g, fibre 0.7g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "oat",
-      "soybens"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Meatballs and Peppersauce",
-    "ingredients": "Water, MILK based vegetable fat mix/cooking CREAM (Skimmed MILK (Finland), water, rapeseed oil, modified maize and tapioca starch, emulsifier(E472e), flavouring, colour(beta-carotene)), cornstarch, chicken bouillon powder (Dried glucose syrup, salt, flavourings, chicken fat 3.8%, chicken skin and meat powder 1.8%, acid (citric acid, lactic acid), spices (white pepper, turmeric), lovage.), margarine (Vegetable fat (palm oil, coconut fat), rapeseed oil, water, salt, emulsifiers (E471 plant based, E472c, E322 sunflower lecithin), acidity regulators (E330, E500), flavouring, vitamin A, vitamin D2, colour (E160a).), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), black pepper, pink pepper (Pink pepper), green pepper, pimento, meatballs (Pork 57%, potato, onion, EGG, water, potato fiber, salt, stabilizer (E450), spices (black, white and cayenne pepper, coriander, turmeric, fenugreek, cumin, fennel, ginger, chili, oregano, garlic), rapeseed oil.). Hiilijalanjälki: 0.09 kg CO2e / annos",
-    "nutrition": "Energy 639kJ, energy 153kcal, fat 8.3g, of which saturated fat 2.8g, carbohydrate 19g, of which sugars 0.9g, protein 0.7g, salt 3.2g, fibre <0.1g, lactose <0.01g.",
-    "meta": {
-     "0": [
-      "G",
-      "L",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "eggs",
-      "milk"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Lounas"
     }
    }
   ]
