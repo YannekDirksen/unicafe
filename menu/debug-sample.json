@@ -17,37 +17,6 @@
     }
    },
    {
-    "name": "Falafel bowl",
-    "ingredients": "Undefined [water, OAT groat (gluten free OAT.)], iceberg salad (Iceberg lettuce), falafel ball (Chickpeas (50 %), onions, rapeseed oil, water, parsley, peperoni peppers, pea protein, coriander, garlic, cumin, thickener (E461, E407a, E508), iodized salt, fermenter (E500), lemon juice, sugar, chili powder, ground black pepper. The country of origin of the chickpea is indicated in connection with the best before labelling.), pickled red cabbage (red cabbage (EU), water, vinegar, sugar, salt), mango (mango 100% (Vietnam)), beetroot hummus (Chickpea (Canada), water, beetroot, SESAME SEED PASTE, rapeseed oil, lemon juice, lingonberry syrup, onion, seasalt, sugar, cumin, black pepper, preservative (citric acid potassium sorbate)), sprout salad (Organic sprouts of green peas), pea groats (Pea), sweet chili sauce (water, sugar, red chili (23 %, Thailand), garlic, salt, modified corn starch, acidity regulator (E260)), undefined [sunflower seed (sunflower seeds (EU)), pumpkin seed (pumpkin seeds (non-EU))], sprout salad (organic daikon radish (50), red clover (25%) and alfalfa (25%) sprouts). Hiilijalanjälki: 0.48 kg CO2e / annos",
-    "nutrition": "Energy 526kJ, energy 126kcal, fat 4.9g, of which saturated fat 0.5g, carbohydrate 14g, of which sugars 5.8g, protein 4.4g, salt 0.40g, fibre 3.2g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "oat",
-      "sesame seeds"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
     "name": "Vegetable croquette, soy yogurt tzatziki,",
     "ingredients": "Vegetable-bean croquet (Carrot, parsnip, faba bean (Finland), rapeseed oil, onion, kidneybean * 6 %, green bean ** 6 %, sunflower seed, leek, pea protein, thickeners (E461, E407a), iodized salt, garlic, black pepper.), undefined [SOY snack (water, hulled SOY beans 11 %, polydextrose (fibre), dextrose, modified starch, sugar, vitamins (D2, riboflavin (B2), B12, folic acid), calcium, stabiliser (pectins), salt, starter culture.), cucumber (Cucumber), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), black pepper, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.)]. Hiilijalanjälki: 0.98 kg CO2e / annos",
     "nutrition": "Energy 459kJ, energy 109kcal, fat 6.7g, of which saturated fat 0.5g, carbohydrate 5.9g, of which sugars 1.0g, protein 5.0g, salt 0.66g, fibre 3.1g, lactose 0g.",
@@ -71,19 +40,42 @@
     }
    },
    {
-    "name": "Macaroni casserole",
-    "ingredients": "Water, OAT product (Oat base (water, gluten free OATS 10%), rapeseed oil, modified starch, emulsifier (E472e), acidity regulator (trisodium citrate, citric acid), stabilizer (guar gum).), macaroni (WHEAT, DURUM WHEAT FLOUR, water.), vegan mince (Water, pea protein, rapeseed powder, salt, flavorings and spices (black and white pepper), beetroot juice concentrate, caramelized sugar, carrageenan. Partially defatted rapeseed powder may cause an allergic reaction in consumers who are allergic to mustard and mustard products.), onion (onion (Poland)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), paprika powder (Paprika), black pepper. Hiilijalanjälki: 0.35 kg CO2e / annos",
-    "nutrition": "Energy 464kJ, energy 111kcal, fat 4.1g, of which saturated fat 0.4g, carbohydrate 14g, of which sugars 1.0g, protein 4.3g, salt 0.48g, fibre 0.8g, lactose 0g.",
+    "name": "Baguette bar",
+    "ingredients": "",
+    "nutrition": "",
+    "meta": {
+     "0": [],
+     "1": [],
+     "2": []
+    },
+    "price": {
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.30",
+      "normal": "9.80",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Lounas"
+    }
+   },
+   {
+    "name": "Breaded Alaska pollock pieces with miso-lime sour cream sauce",
+    "ingredients": "Breaded ALASKAN SAITHE (ALASKAN POLLOCK (Gadus chalcogrammus) (60%), bread crumbs (rice flour, chickpea flour, corn starch,salt, dextrose), water, rape seed oil, potato starch, batter mix (rice flour, potato starch, modified potato starch (E1422), salt, onion, spice extract), salt, onion, white pepper.), SOURCREAM (pasteurized CREAM (Finland), fermentation culture.), miso paste (water, SOYBEAN, rice, salt), lime juice (lime juice from concentrate (non-EU), preservative (E224 POTASSIUM METABISULPHITE).), chives (chives (EU)), sugar (sugar (Netherlands)). Hiilijalanjälki: 0.48 kg CO2e / annos",
+    "nutrition": "Energy 766kJ, energy 184kcal, fat 9.4g, of which saturated fat 2.0g, carbohydrate 14g, of which sugars 1.5g, protein 11g, salt 0.73g, fibre <0.1g, lactose 0g.",
     "meta": {
      "0": [
+      "G",
       "KELA",
-      "Veg",
+      "L",
       "Ilmastovalinta"
      ],
      "1": [
-      "cereals containing gluten",
-      "oat",
-      "wheat"
+      "fish",
+      "milk",
+      "soybens",
+      "sulfur dioxide and sulfits"
      ],
      "2": [
       "Ilmastovalinta"
@@ -98,7 +90,7 @@
       "student_hyy": "3.10",
       "graduate_hyy": "6.35"
      },
-     "name": "Vegaanilounas"
+     "name": "Lounas"
     }
    }
   ]
