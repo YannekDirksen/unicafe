@@ -3,7 +3,7 @@
   "title": "Kaivopiha",
   "items": [
    {
-    "name": "Restaurant is open 11.00-15.00",
+    "name": "Restaurant closed ",
     "ingredients": "",
     "nutrition": "",
     "meta": {
@@ -17,80 +17,24 @@
     }
    },
    {
-    "name": "Pulled Vego Ragù",
-    "ingredients": "Cherry tomato (cherry tomatoes, tomato juice, salt, acidity regulator: citric acid), pulled soya strips (Water, SOY PROTEIN (38 %), rapeseed oil, lemon juice, spices (including paprika, cumin), onion, salt, garlic, apple extract, brown sugar, natural flavors.), water, vegetable mix (CELERIAC, carrot, leek, CELERY, onion), crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), tomato puree (tomato (100 %, Portugal)), onion (onion (100%)), fond (\nWater, salt, flavouring, sugar, onion, stabiliser (xanthan gum), spices.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), canola oil (rapeseed oil), soft brown sugar (Sugar and cane sugar syrup), pesto (sunflower oil (65%, EU and non-EU), concentrated basil (30%, Italy), salt, corn starch, garlic, wine vinegar, fructose, acidity regulators (E270, E330).), balsamic vinegar (wine vinegar (Italy), grape must concentrate, colour (E150d). Contains SULFITES.), red wine vinegar (red wine vinegar, preservative (potassium hydrogen SULPHITE)), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), vegetable bouillon powder (Salt, dried glucose syrup, flavourings, onion powder 5,8%, modified starch, maltodextrin, rapeseed oil, vegetable concentrate 3,4% ( carrot, leek, mushroom, broccoli, red bell pepper), spices (turmeric, white pepper, coriander seeds), sugar, sprite vinegar powder.), thyme, flat-leaf parsley (Leaf parsley 100%), black pepper (Black pepper), oregano (Oregano.), basil (Basil.), bay leaf (Bay leaf). Hiilijalanjälki: 0.23 kg CO2e / annos",
-    "nutrition": "Energy 287kJ, energy 69kcal, fat 2.3g, of which saturated fat 0.1g, carbohydrate 5.8g, of which sugars 4.9g, protein 5.5g, salt 0.83g, fibre 1.2g, lactose <0.01g.",
+    "name": "Baguette bar",
+    "ingredients": "",
+    "nutrition": "",
     "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg",
-      "Ilmastovalinta"
-     ],
-     "1": [
-      "celery",
-      "soybens",
-      "sulfur dioxide and sulfits"
-     ],
-     "2": [
-      "Ilmastovalinta"
-     ]
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Vegaanilounas"
-    }
-   },
-   {
-    "name": "Chicken kebab in tomato sauce and Iskender sauce",
-    "ingredients": "Water, chicken kebab (chicken meat (92 %)(origin Finland), water, iodized salt, yeast extract, maltodextrin, dextrose, garlic, black pepper, chili, flavouring, flavour enhancer (E631), stabilizers (E450, E451).), undefined [Turkish YOGHURT (pasteurised MILK and CREAM, MILK powder, starter culture.), YOGHURT (Pasteurized MILK (Finland) and starter culture (asidofilus-bifido)), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), sugar (sugar (Netherlands)), mint, salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), white pepper (White pepper.)], crushed tomatoes (tomato (Italy), tomato juice (Italy), acidity regulator (E330)), onion, tomato puree (tomato (100 %, Portugal)), jalapeno slices (jalapeño (Mexico), water, vinegar, salt, firming agent (E509), garlic), chopped chili (100% chopped red chilli), cornstarch, canola oil (rapeseed oil), salt, low sodium (englantiSodium chloride, potassium chloride, magnesium sulfate, lysine hydrochloride, anti-caking agent (silica), potassium iodide.), crushed garlic (garlic (80%, Eu), water, sugar, white wine vinegar, acidity regulator (E330), preservative (E211)), sugar (sugar (Netherlands)), black pepper (Black pepper), coriander (Coriander.), cumin (Cumin.). Hiilijalanjälki: 0.59 kg CO2e / annos",
-    "nutrition": "Energy 328kJ, energy 78kcal, fat 3.6g, of which saturated fat 1.1g, carbohydrate 5.2g, of which sugars 3.5g, protein 6.3g, salt 0.75g, fibre 0.8g, lactose <0.01g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "L"
-     ],
-     "1": [
-      "milk"
-     ],
-     "2": []
-    },
-    "price": {
-     "value": {
-      "student": "3.10",
-      "graduate": "6.35",
-      "contract": "7.30",
-      "normal": "9.80",
-      "student_hyy": "3.10",
-      "graduate_hyy": "6.35"
-     },
-     "name": "Lounas"
-    }
-   },
-   {
-    "name": "White rice",
-    "ingredients": "Water, rice (parboiled long-grain rice)",
-    "nutrition": "Energy 497kJ, energy 117kcal, fat 0.6g, of which saturated fat 0.2g, carbohydrate 25g, of which sugars <0.5g, protein 2.5g, salt <0.01g, fibre 0.5g, lactose 0g.",
-    "meta": {
-     "0": [
-      "G",
-      "KELA",
-      "Veg"
-     ],
+     "0": [],
      "1": [],
      "2": []
     },
     "price": {
-     "value": [],
-     "name": "Lisäke"
+     "value": {
+      "student": "3.10",
+      "graduate": "6.35",
+      "contract": "7.70",
+      "normal": "10.30",
+      "student_hyy": "3.10",
+      "graduate_hyy": "6.35"
+     },
+     "name": "Lounas"
     }
    }
   ]
